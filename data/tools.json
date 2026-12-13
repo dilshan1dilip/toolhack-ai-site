@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "tools": [
+    {
+      "slug": "claude-duet",
+      "name": "Claude Duet",
+      "title": "Claude Duet: Proactive AI Agent for Faster Work",
+      "summary": "Claude Duet is a proactive AI chatbot designed for workplace tasks. It can draft briefs, suggest next steps, and flag missing information. Check the link for more details.",
+      "use_case": "Typing ‘Create a brief for a marketing campaign’ and receiving a polished draft ready to send.",
+      "limitation": "It may miss nuances in industry‑specific jargon and isn’t a substitute for detailed human review.",
+      "category": "chatbot",
+      "tags": [
+        "claude duet",
+        "ai chatbot",
+        "work automation",
+        "productivity",
+        "ai assistant",
+        "proactive ai",
+        "toolhack",
+        "software"
+      ],
+      "url": "https://claude.com/product/claude-duet",
+      "affiliate": false,
+      "link_checked": "2026-12-13",
+      "youtube": {
+        "id": "yjqT0XS8vmo",
+        "publish_at": "2026-12-13T20:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1639047917407645",
+        "publish_at": "2026-12-13T20:00:00+00:00"
+      },
+      "added": "2026-12-13"
+    },
+    {
+      "slug": "koyal-tts-by-plivo",
+      "name": "Koyal TTS by Plivo",
+      "title": "Koyal TTS Delivers Real-Time Voice Agents in Under 200ms",
+      "summary": "Koyal TTS is a real-time text-to-speech engine built for fast conversational voice agents. It delivers native speech in over fourteen languages with latency under two hundred milliseconds. This helps developers remove unnatural delays in automated voice interactions.",
+      "use_case": "Deploying responsive, natural-sounding voice support bots for phone calls without conversational lag.",
+      "limitation": "Tailored for interactive real-time agent dialog rather than offline media production like video voiceovers or audiobooks.",
+      "category": "voice",
+      "tags": [
+        "koyal tts",
+        "plivo",
+        "text to speech",
+        "voice ai",
+        "ai voice agent",
+        "conversational ai",
+        "developer tools",
+        "real time voice"
+      ],
+      "url": "https://www.plivo.com/text-to-speech/",
+      "affiliate": false,
+      "link_checked": "2026-12-13",
+      "youtube": {
+        "id": "hWnrv73m68A",
+        "publish_at": "2026-12-13T17:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1958111555572935",
+        "publish_at": "2026-12-13T17:00:00+00:00"
+      },
+      "added": "2026-12-13"
+    }
+  ]
+}

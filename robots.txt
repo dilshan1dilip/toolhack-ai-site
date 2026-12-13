@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dilshan1dilip.github.io/toolhack-ai-site/sitemap.xml

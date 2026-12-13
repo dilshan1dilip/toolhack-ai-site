@@ -1,0 +1,41 @@
+name: Build site
+
+# Rebuilds the static pages from data/tools.json and commits them to main (GitHub Pages serves main, root).
+# - push: the Toolhack AI pipeline pushes data/tools.json after each upload; template edits rebuild too
+# - schedule: every 3 hours, so a tool's video links appear soon after the video goes live
+on:
+  push:
+    branches: [main]
+    paths: ["data/**", "scripts/**", "assets/**", ".github/workflows/build.yml"]
+  schedule:
+    - cron: "15 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate tools.json
+        run: python -c "import json; d=json.load(open('data/tools.json')); assert isinstance(d.get('tools'), list); print(len(d['tools']), 'tools')"
+      - name: Build pages
+        run: python scripts/build.py
+      - name: Commit changed pages
+        run: |
+          git add -A -- index.html privacy.html 404.html robots.txt sitemap.xml .nojekyll tools about terms
+          if git diff --cached --quiet; then echo "Pages already up to date."; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Rebuild site pages"
+          git pull -q --rebase origin main   # the pipeline may have pushed data meanwhile
+          git push -q origin HEAD:main
