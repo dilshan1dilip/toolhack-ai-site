@@ -2,6 +2,37 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "softsync",
+      "name": "SoftSync",
+      "title": "SoftSync: The All-in-One AI CRM for Business Growth",
+      "summary": "SoftSync is an AI CRM built to unify your customer management in one place. It helps growing teams streamline daily communication and scale operations efficiently. Check out how it organizes business workflows without multiple disconnected apps.",
+      "use_case": "Centralizing customer communication and pipeline tracking into a single AI platform instead of juggling multiple separate apps.",
+      "limitation": "Integration requirements and specific feature sets depend on your existing stack, so users must verify compatibility.",
+      "category": "business",
+      "tags": [
+        "softsync",
+        "softsync review",
+        "how to use softsync",
+        "softsync tutorial",
+        "ai crm",
+        "softsync alternative",
+        "ai crm software",
+        "ai business tools"
+      ],
+      "url": "https://softsync.ai/",
+      "affiliate": false,
+      "link_checked": "2026-12-13",
+      "youtube": {
+        "id": "T4WcqjjDa9o",
+        "publish_at": "2026-12-14T00:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1507238474611090",
+        "publish_at": "2026-12-14T00:00:00+00:00"
+      },
+      "added": "2026-12-13"
+    },
+    {
       "slug": "claude-duet",
       "name": "Claude Duet",
       "title": "Claude Duet: Proactive AI Agent for Faster Work",
