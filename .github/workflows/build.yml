@@ -30,6 +30,9 @@ jobs:
       - name: Validate tools.json
         run: python -c "import json; d=json.load(open('data/tools.json')); assert isinstance(d.get('tools'), list); print(len(d['tools']), 'tools')"
       - name: Build pages
+        env:
+          # Repo variable SITE_BASE switches the site to a custom domain (e.g. https://www.example.com); unset = github.io
+          SITE_BASE: ${{ vars.SITE_BASE || 'https://dilshan1dilip.github.io/toolhack-ai-site' }}
         run: python scripts/build.py
       - name: Commit changed pages
         run: |

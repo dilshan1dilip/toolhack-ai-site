@@ -12,3 +12,20 @@ https://dilshan1dilip.github.io/toolhack-ai-site/
 
 `/privacy.html` and the home page are the Google OAuth app's branding URLs: keep both paths.
 Generated HTML is committed; edit `scripts/build.py`, not the HTML.
+
+## Moving to a custom domain later
+
+The site stays on `dilshan1dilip.github.io/toolhack-ai-site` until there's a domain worth owning (AdSense needs one).
+Switching is a settings change, not a rebuild of the generator:
+
+1. Buy the domain, then verify it for GitHub Pages (GitHub → Settings → Pages → verified domains: add the `TXT` record it shows).
+2. DNS for `www.<domain>`: `CNAME` → `dilshan1dilip.github.io`. Apex `<domain>`: `A` 185.199.108.153, .109.153,
+   .110.153, .111.153 (and `AAAA` 2606:50c0:8000::153, 8001::153, 8002::153, 8003::153).
+3. Repo → Settings → Secrets and variables → Actions → Variables: `SITE_BASE` = `https://www.<domain>`.
+4. Repo → Settings → Pages → Custom domain: `www.<domain>` (this commits a `CNAME` file), wait for the DNS check,
+   then tick **Enforce HTTPS** once the certificate is issued.
+5. Run **Build site** (workflow_dispatch) so links, canonical URLs, sitemap and JSON-LD use the new base.
+6. Google Auth Platform → Branding: home `https://www.<domain>/`, privacy `https://www.<domain>/privacy.html`,
+   authorised domain `<domain>` (verify it in Search Console first). The pipeline's existing YouTube token keeps working.
+7. Update the site URL in YouTube Studio → Links, the Facebook Page links, and the pipeline's link-checker User-Agent
+   (`toolhack/links.py`). GitHub redirects the old github.io URLs to the custom domain.
