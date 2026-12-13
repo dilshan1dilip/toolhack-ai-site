@@ -36,7 +36,7 @@ jobs:
         run: python scripts/build.py
       - name: Commit changed pages
         run: |
-          git add -A -- index.html privacy.html 404.html robots.txt sitemap.xml .nojekyll tools about terms
+          git add -A -- index.html privacy.html 404.html robots.txt sitemap.xml feed.xml .nojekyll tools about terms
           if git diff --cached --quiet; then echo "Pages already up to date."; exit 0; fi
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -q -m "Rebuild site pages"

@@ -101,3 +101,12 @@ a.chip:hover { color: var(--text); border-color: var(--cyan); }
 .foot .wrap { display: grid; gap: 10px; }
 .foot nav { display: flex; gap: 6px 16px; flex-wrap: wrap; }
 .foot a { color: var(--muted); }
+
+/* category counts, previous/next tool */
+.chip .n { opacity: .7; margin-left: 2px; }
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 24px 0 8px; }
+.pager a { display: block; padding: 14px 16px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--card); color: var(--text); text-decoration: none; }
+.pager a:hover { border-color: var(--cyan); }
+.pager a span { display: block; font-size: .8rem; color: var(--muted); }
+.pager a.next { text-align: right; }
+@media (max-width: 520px) { .pager { grid-template-columns: 1fr; } .pager a.next { text-align: left; } }

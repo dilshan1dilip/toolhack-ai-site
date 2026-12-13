@@ -6,7 +6,7 @@ Writes (all at the repo root, served by GitHub Pages):
   tools/index.html               AI tools directory with a small client-side search
   tools/<slug>/index.html        one page per tool
   tools/category/<cat>/index.html
-  about/, terms/, privacy.html (URL kept for Google OAuth branding), 404.html, sitemap.xml, robots.txt
+  about/, terms/, privacy.html (URL kept for Google OAuth branding), 404.html, sitemap.xml, robots.txt, feed.xml
 
 Run: python scripts/build.py            (SITE_BASE / BUILD_NOW env vars override the base URL and "now")
 Video links appear only once a video's go-live time has passed, so the scheduled site build reveals them.
@@ -89,13 +89,60 @@ def clip(text: str, n: int) -> str:
     return text if len(text) <= n else text[: n - 1].rsplit(" ", 1)[0] + "…"
 
 
+def safe_url(u: str | None) -> str | None:
+    """Only plain http(s) links are ever rendered (no javascript:, data: or malformed addresses)."""
+    try:
+        parts = urlparse((u or "").strip())
+    except ValueError:
+        return None
+    return u.strip() if parts.scheme in ("http", "https") and "." in parts.netloc else None
+
+
+def out_link(t: dict) -> tuple[str | None, str]:
+    """(url, rel) for a tool's outbound link. Affiliate/referral links are always rel="sponsored nofollow"
+    (Google's and the FTC's requirement for paid links); editorial links to an official site stay followed."""
+    url = safe_url(t.get("url"))
+    return url, ("sponsored nofollow noopener" if t.get("affiliate") else "noopener")
+
+
+def _tokens(t: dict) -> set[str]:
+    stop = {"ai", "tool", "tools", "for", "the", "and", "with", "to", "of", "a", "review", "how", "use", "new",
+            "best", "alternative", "tutorial", "hacks", "toolhack", "beginners"}
+    own = set(" ".join([t.get("name", "")]).lower().split())
+    words = set(" ".join(t.get("tags", [])).lower().replace("-", " ").split())
+    return words - stop - own
+
+
+def related_tools(t: dict, tools: list[dict], n: int = 3) -> list[dict]:
+    """Up to n other tools: same category and shared tag words first, then the newest, so the section is never
+    empty once there are other tools. `tools` is newest first."""
+    mine = _tokens(t)
+    scored = []
+    for i, r in enumerate(tools):
+        if r["slug"] == t["slug"]:
+            continue
+        score = (3 if r.get("category", "other") == t.get("category", "other") else 0) + min(len(mine & _tokens(r)), 4)
+        scored.append((-score, i, r))
+    return [r for _, _, r in sorted(scored, key=lambda x: x[:2])[:n]]
+
+
+def cat_chips(tools: list[dict], current: str | None = None) -> str:
+    """Category links with tool counts, biggest first (the current category is left out)."""
+    counts: dict[str, int] = {}
+    for t in tools:
+        counts[t.get("category", "other")] = counts.get(t.get("category", "other"), 0) + 1
+    order = sorted(counts, key=lambda c: (-counts[c], cat_name(c)))
+    return "".join(f'<a class="chip cat" href="{P}/tools/category/{e(c)}/">{e(cat_name(c))} <span class="n">{counts[c]}</span></a>'
+                   for c in order if c != current)
+
+
 # ---------------------------------------------------------------- layout
 
 def page(path: str, title: str, desc: str, body: str, *, nav: str = "", og_type: str = "website",
          image: str | None = None, jsonld: list | None = None, noindex: bool = False) -> str:
     url = f"{BASE}{path}"
     image = image or f"{BASE}/assets/og.jpg"
-    ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>'
+    ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False).replace("<", "\\u003c")}</script>'
                  for x in (jsonld or []))
     links = [("Home", "/", "home"), ("AI Tools", "/tools/", "tools"), ("About", "/about/", "about")]
     navhtml = "".join(f'<a href="{P}{h}"{" aria-current=page" if k == nav else ""}>{n}</a>' for n, h, k in links)
@@ -120,6 +167,7 @@ def page(path: str, title: str, desc: str, body: str, *, nav: str = "", og_type:
 <link rel="icon" type="image/png" href="{P}/assets/favicon.png">
 <link rel="apple-touch-icon" href="{P}/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="{P}/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Toolhack AI – new AI tools" href="{P}/feed.xml">
 {ld}
 </head>
 <body>
@@ -162,8 +210,7 @@ def crumbs_ld(items: list[tuple[str, str]]) -> dict:
 
 def home(tools: list[dict]) -> str:
     latest = "".join(card(t) for t in tools[:6]) or '<p class="empty">The first tools are on their way.</p>'
-    cats = sorted({t.get("category", "other") for t in tools})
-    chips = "".join(f'<a class="chip cat" href="{P}/tools/category/{c}/">{e(cat_name(c))}</a>' for c in cats)
+    chips = cat_chips(tools)
     body = f"""<div class="hero"><div class="wrap">
 <h1>One new <span class="grad">AI tool</span> every day, tested in 60 seconds</h1>
 <p class="lead">Toolhack AI finds useful new AI tools and shows what each one does, who it's for, and its limits.
@@ -196,13 +243,12 @@ SEARCH_JS = """<script>
 (function(){var q=document.getElementById('q'),cards=[].slice.call(document.querySelectorAll('.card')),
 none=document.getElementById('none');if(!q)return;q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),
 n=0;cards.forEach(function(c){var ok=!v||c.getAttribute('data-q').indexOf(v)>-1;c.hidden=!ok;if(ok)n++;});
-none.hidden=n>0;});})();
+none.hidden=n>0;var k=document.getElementById('count');if(k)k.textContent=v?(n+' of '+cards.length+' tools match'):(cards.length+' tools, newest first.');});})();
 </script>"""
 
 
 def directory(tools: list[dict]) -> str:
-    cats = sorted({t.get("category", "other") for t in tools})
-    chips = "".join(f'<a class="chip cat" href="{P}/tools/category/{c}/">{e(cat_name(c))}</a>' for c in cats)
+    chips = cat_chips(tools)
     grid = "".join(card(t) for t in tools) or '<p class="empty">The first tools are on their way.</p>'
     body = f"""<div class="wrap">
 <p class="crumbs"><a href="{P}/">Home</a> › AI Tools</p>
@@ -211,8 +257,9 @@ def directory(tools: list[dict]) -> str:
 official link.</p>
 <div class="tools-bar"><input id="q" type="search" placeholder="Search tools, e.g. voice, video, coding" aria-label="Search AI tools"></div>
 <div class="meta" style="margin-bottom:16px">{chips}</div>
+<p id="count" class="small" aria-live="polite">{len(tools)} tools, newest first.</p>
 <div class="grid">{grid}</div>
-<p id="none" class="empty" hidden>No tools match that search yet.</p>
+<p id="none" class="empty" hidden>No tools match that search yet. Try a broader word, or pick a category above.</p>
 </div>{SEARCH_JS}"""
     ld = [crumbs_ld([("Home", "/"), ("AI Tools", "/tools/")]),
           {"@context": "https://schema.org", "@type": "ItemList", "name": "AI tools on Toolhack AI",
@@ -223,15 +270,19 @@ official link.</p>
                 "verified official links.", body, nav="tools", jsonld=ld)
 
 
-def category(c: str, tools: list[dict]) -> str:
+def category(c: str, tools: list[dict], everything: list[dict]) -> str:
     name, blurb = CATEGORIES.get(c, CATEGORIES["other"])
     grid = "".join(card(t) for t in tools)
+    others = cat_chips(everything, current=c)
+    more = "".join(card(t) for t in [t for t in everything if t.get("category", "other") != c][:3])
     body = f"""<div class="wrap">
 <p class="crumbs"><a href="{P}/">Home</a> › <a href="{P}/tools/">AI Tools</a> › {e(name)}</p>
 <h1 style="margin:10px 0 6px">{e(name)}</h1>
 <p class="lead">{e(blurb)}</p>
 <div class="grid">{grid}</div>
-<p style="margin-top:20px"><a href="{P}/tools/">← All AI tools</a></p>
+{f'<section><h2>Other categories</h2><div class="meta">{others}</div></section>' if others else ''}
+{f'<section><h2>Latest from other categories</h2><div class="grid">{more}</div></section>' if more else ''}
+<p style="margin-top:20px"><a href="{P}/tools/">← All {len(everything)} AI tools</a></p>
 </div>"""
     path = f"/tools/category/{c}/"
     ld = [crumbs_ld([("Home", "/"), ("AI Tools", "/tools/"), (name, path)])]
@@ -239,17 +290,21 @@ def category(c: str, tools: list[dict]) -> str:
                 body, nav="tools", jsonld=ld)
 
 
-def tool_page(t: dict, related: list[dict]) -> str:
+def tool_page(t: dict, related: list[dict], newer: dict | None = None, older: dict | None = None,
+              total: int = 0) -> str:
     v = videos(t)
     c = t.get("category", "other")
     path = f"/tools/{t['slug']}/"
-    rel = 'sponsored noopener' if t.get("affiliate") else 'noopener'
-    link = (f'<p><a class="btn primary" href="{e(t["url"])}" rel="{rel}" target="_blank">Visit {e(t["name"])} →</a></p>'
-            f'<p class="small">Official site, checked {e(t.get("link_checked") or "")}.</p>'
-            if t.get("url") else '<p class="small">Official link coming soon.</p>')
+    url, rel = out_link(t)
+    checked = f', checked {e(t["link_checked"])}' if t.get("link_checked") else ""
+    note = (f'Affiliate link to the official site{checked}. <a href="{P}/terms/#affiliate">What this means</a>.'
+            if t.get("affiliate") else f'Official site{checked}.')
+    link = (f'<p><a class="btn primary" href="{e(url)}" rel="{rel}" target="_blank">Visit {e(t["name"])} →</a></p>'
+            f'<p class="small">{note}</p>'
+            if url else '<p class="small">Official link coming soon.</p>')
     disclose = ('<div class="box disclose"><strong>Affiliate link.</strong> If you sign up through this link, Toolhack AI '
                 'may earn a commission at no extra cost to you. It never changes what we say about a tool.</div>'
-                if t.get("affiliate") and t.get("url") else "")
+                if t.get("affiliate") and url else "")
     watch = []
     if v["youtube"]:
         vid = t["youtube"]["id"]
@@ -267,6 +322,12 @@ def tool_page(t: dict, related: list[dict]) -> str:
                      f'<a href="{YT}" rel="noopener">YouTube</a> and <a href="{FB}" rel="noopener">Facebook</a>.</p>')
     tags = "".join(f'<span class="chip">{e(x)}</span>' for x in t.get("tags", []))
     rel_html = "".join(card(r) for r in related)
+    pager = ""
+    if newer or older:
+        cell = lambda r, label, cls: (f'<a class="{cls}" href="{P}/tools/{e(r["slug"])}/"><span>{label}</span>'
+                                      f'<strong>{e(r["name"])}</strong></a>' if r else '<span></span>')
+        pager = (f'<nav class="pager" aria-label="More tools">{cell(older, "← Previous tool", "prev")}'
+                 f'{cell(newer, "Next tool →", "next")}</nav>')
     body = f"""<div class="wrap">
 <p class="crumbs"><a href="{P}/">Home</a> › <a href="{P}/tools/">AI Tools</a> › <a href="{P}/tools/category/{e(c)}/">{e(cat_name(c))}</a> › {e(t['name'])}</p>
 <div class="tool-head"><h1>{e(t['name'])}</h1>
@@ -286,7 +347,9 @@ def tool_page(t: dict, related: list[dict]) -> str:
 <div class="btns"><a class="btn primary" href="{YT_SUB}" rel="noopener">Subscribe on YouTube</a><a class="btn" href="{FB}" rel="noopener">Follow on Facebook</a></div></div>
 </aside>
 </div>
-{f'<section><h2>More {e(cat_name(c))}</h2><div class="grid">{rel_html}</div></section>' if rel_html else ''}
+{f'<section><h2>Related AI tools</h2><div class="grid">{rel_html}</div></section>' if rel_html else ''}
+{pager}
+<p><a href="{P}/tools/category/{e(c)}/">More {e(cat_name(c))} →</a> · <a href="{P}/tools/">{f"All {total} AI tools" if total else "All AI tools"} →</a></p>
 <p class="small">Summary written by Toolhack AI. Tool names and trademarks belong to their owners; Toolhack AI is not
 affiliated with {e(t['name'])}.</p>
 </div>"""
@@ -438,6 +501,23 @@ def load() -> list[dict]:
     return tools
 
 
+def feed(tools: list[dict]) -> str:
+    """Atom feed of the newest tools (feed readers and aggregators bring repeat visits for free)."""
+    def stamp(t: dict) -> str:
+        at = parse_time((t.get("youtube") or {}).get("publish_at"))
+        at = min(at, NOW) if at else None
+        return at.strftime("%Y-%m-%dT%H:%M:%SZ") if at else f"{live_date(t)}T00:00:00Z"
+    items = "".join(
+        f"<entry><title>{e(t['name'])}</title><link href=\"{e(BASE)}/tools/{e(t['slug'])}/\"/>"
+        f"<id>{e(BASE)}/tools/{e(t['slug'])}/</id><updated>{stamp(t)}</updated>"
+        f"<summary>{e(clip(t.get('summary', ''), 300))}</summary></entry>" for t in tools[:30])
+    updated = max((stamp(t) for t in tools), default=NOW.strftime("%Y-%m-%dT%H:%M:%SZ"))
+    return (f'<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">'
+            f"<title>Toolhack AI – new AI tools</title><link href=\"{e(BASE)}/\"/>"
+            f"<link rel=\"self\" href=\"{e(BASE)}/feed.xml\"/><id>{e(BASE)}/</id><updated>{updated}</updated>"
+            f"<author><name>Toolhack AI</name></author>{items}</feed>\n")
+
+
 def write(rel: str, text: str) -> None:
     out = ROOT / rel
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -453,10 +533,11 @@ def build() -> int:
     for t in tools:
         by_cat.setdefault(t.get("category", "other"), []).append(t)
     for c, items in by_cat.items():
-        write(f"tools/category/{c}/index.html", category(c, items))
-    for t in tools:
-        related = [r for r in by_cat[t.get("category", "other")] if r["slug"] != t["slug"]][:3]
-        write(f"tools/{t['slug']}/index.html", tool_page(t, related))
+        write(f"tools/category/{c}/index.html", category(c, items, tools))
+    for i, t in enumerate(tools):  # newest first: the "next" tool is the newer one
+        newer = tools[i - 1] if i > 0 else None
+        older = tools[i + 1] if i + 1 < len(tools) else None
+        write(f"tools/{t['slug']}/index.html", tool_page(t, related_tools(t, tools), newer, older, len(tools)))
     write("about/index.html", about())
     write("terms/index.html", terms())
     write("privacy.html", privacy())
@@ -471,6 +552,7 @@ def build() -> int:
     sm = "".join(f"<url><loc>{e(BASE + u)}</loc><lastmod>{d}</lastmod></url>" for u, d in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/'
                          f'sitemap/0.9">{sm}</urlset>\n')
+    write("feed.xml", feed(tools))
     print(f"Built {len(tools)} tool pages, {len(by_cat)} categories, {len(urls)} URLs in the sitemap.")
     return len(tools)
 

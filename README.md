@@ -10,6 +10,12 @@ https://dilshan1dilip.github.io/toolhack-ai-site/
 - `.github/workflows/build.yml` – rebuilds and commits the pages when data or templates change, and every hour
   (video links appear once each video's go-live time passes)
 
+Each tool page links onward: related tools (same category and shared tags first, then the newest), previous/next
+tool, its category and the full directory. `feed.xml` is an Atom feed of the newest tools.
+Outbound links: only `http(s)` URLs are rendered; a tool flagged `"affiliate": true` in `data/tools.json` gets
+`rel="sponsored nofollow"`, an "Affiliate link" note beside the button and the disclosure box. Nothing else is needed
+when an affiliate programme is approved later.
+
 `/privacy.html` and the home page are the Google OAuth app's branding URLs: keep both paths.
 Generated HTML is committed; edit `scripts/build.py`, not the HTML.
 

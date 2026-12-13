@@ -18,6 +18,7 @@
 <link rel="icon" type="image/png" href="/toolhack-ai-site/assets/favicon.png">
 <link rel="apple-touch-icon" href="/toolhack-ai-site/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/toolhack-ai-site/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Toolhack AI – new AI tools" href="/toolhack-ai-site/feed.xml">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dilshan1dilip.github.io/toolhack-ai-site/"}, {"@type": "ListItem", "position": 2, "name": "AI Tools", "item": "https://dilshan1dilip.github.io/toolhack-ai-site/tools/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "AI tools on Toolhack AI", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://dilshan1dilip.github.io/toolhack-ai-site/tools/claude-duet/", "name": "Claude Duet"}, {"@type": "ListItem", "position": 2, "url": "https://dilshan1dilip.github.io/toolhack-ai-site/tools/koyal-tts-by-plivo/", "name": "Koyal TTS by Plivo"}]}</script>
 </head>
 <body>
@@ -33,7 +34,8 @@
 <p class="lead">Every AI tool featured on Toolhack AI, newest first, with a short summary, its best use and a checked
 official link.</p>
 <div class="tools-bar"><input id="q" type="search" placeholder="Search tools, e.g. voice, video, coding" aria-label="Search AI tools"></div>
-<div class="meta" style="margin-bottom:16px"><a class="chip cat" href="/toolhack-ai-site/tools/category/chatbot/">AI Chatbots &amp; Assistants</a><a class="chip cat" href="/toolhack-ai-site/tools/category/voice/">AI Voice &amp; Speech Tools</a></div>
+<div class="meta" style="margin-bottom:16px"><a class="chip cat" href="/toolhack-ai-site/tools/category/chatbot/">AI Chatbots &amp; Assistants <span class="n">1</span></a><a class="chip cat" href="/toolhack-ai-site/tools/category/voice/">AI Voice &amp; Speech Tools <span class="n">1</span></a></div>
+<p id="count" class="small" aria-live="polite">2 tools, newest first.</p>
 <div class="grid"><article class="card" data-cat="chatbot" data-q="claude duet claude duet is a proactive ai chatbot designed for workplace tasks. it can draft briefs, suggest next steps, and flag missing information. check the link for more details. ai chatbots &amp; assistants claude duet ai chatbot work automation productivity ai assistant proactive ai toolhack software">
 <h3><a href="/toolhack-ai-site/tools/claude-duet/">Claude Duet</a></h3>
 <p>Claude Duet is a proactive AI chatbot designed for workplace tasks. It can draft briefs, suggest next steps, and flag missing information. Check the…</p>
@@ -43,12 +45,12 @@ official link.</p>
 <p>Koyal TTS is a real-time text-to-speech engine built for fast conversational voice agents. It delivers native speech in over fourteen languages with…</p>
 <div class="meta"><a class="chip cat" href="/toolhack-ai-site/tools/category/voice/">AI Voice &amp; Speech Tools</a><span class="chip soon">Video soon</span></div>
 </article></div>
-<p id="none" class="empty" hidden>No tools match that search yet.</p>
+<p id="none" class="empty" hidden>No tools match that search yet. Try a broader word, or pick a category above.</p>
 </div><script>
 (function(){var q=document.getElementById('q'),cards=[].slice.call(document.querySelectorAll('.card')),
 none=document.getElementById('none');if(!q)return;q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),
 n=0;cards.forEach(function(c){var ok=!v||c.getAttribute('data-q').indexOf(v)>-1;c.hidden=!ok;if(ok)n++;});
-none.hidden=n>0;});})();
+none.hidden=n>0;var k=document.getElementById('count');if(k)k.textContent=v?(n+' of '+cards.length+' tools match'):(cards.length+' tools, newest first.');});})();
 </script>
 </main>
 <footer class="foot"><div class="wrap">
