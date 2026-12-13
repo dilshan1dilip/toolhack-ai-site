@@ -7,7 +7,7 @@ https://dilshan1dilip.github.io/toolhack-ai-site/
 - `scripts/build.py` – generates every page (standard library only): home, `/tools/`, `/tools/<slug>/`,
   `/tools/category/<cat>/`, `/about/`, `/terms/`, `/privacy.html`, `404.html`, `sitemap.xml`, `robots.txt`
 - `assets/` – stylesheet, logo, favicon, share image
-- `.github/workflows/build.yml` – rebuilds and commits the pages when data or templates change, and every 3 hours
+- `.github/workflows/build.yml` – rebuilds and commits the pages when data or templates change, and every hour
   (video links appear once each video's go-live time passes)
 
 `/privacy.html` and the home page are the Google OAuth app's branding URLs: keep both paths.

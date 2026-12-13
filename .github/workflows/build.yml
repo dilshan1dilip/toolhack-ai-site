@@ -2,13 +2,13 @@ name: Build site
 
 # Rebuilds the static pages from data/tools.json and commits them to main (GitHub Pages serves main, root).
 # - push: the Toolhack AI pipeline pushes data/tools.json after each upload; template edits rebuild too
-# - schedule: every 3 hours, so a tool's video links appear soon after the video goes live
+# - schedule: hourly, so a tool's video links appear soon after the video goes live
 on:
   push:
     branches: [main]
     paths: ["data/**", "scripts/**", "assets/**", ".github/workflows/build.yml"]
   schedule:
-    - cron: "15 */3 * * *"
+    - cron: "5 * * * *"
   workflow_dispatch:
 
 permissions:

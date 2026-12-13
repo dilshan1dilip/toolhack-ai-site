@@ -29,6 +29,7 @@ NOW = (dt.datetime.fromisoformat(os.environ["BUILD_NOW"]) if os.environ.get("BUI
 SITE = "Toolhack AI"
 YT = "https://www.youtube.com/@toolhackaihq"
 FB = "https://www.facebook.com/ToolhackAIHQ"
+YT_SUB = YT + "?sub_confirmation=1"     # opens the subscribe prompt
 EMAIL = "dilshan1dilip@gmail.com"
 
 CATEGORIES = {
@@ -98,7 +99,7 @@ def page(path: str, title: str, desc: str, body: str, *, nav: str = "", og_type:
                  for x in (jsonld or []))
     links = [("Home", "/", "home"), ("AI Tools", "/tools/", "tools"), ("About", "/about/", "about")]
     navhtml = "".join(f'<a href="{P}{h}"{" aria-current=page" if k == nav else ""}>{n}</a>' for n, h, k in links)
-    navhtml += f'<a href="{YT}" rel="noopener">YouTube</a>'
+    navhtml += f'<a href="{YT}" rel="noopener">YouTube</a><a href="{FB}" rel="noopener">Facebook</a>'
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -167,7 +168,7 @@ def home(tools: list[dict]) -> str:
 <h1>One new <span class="grad">AI tool</span> every day, tested in 60 seconds</h1>
 <p class="lead">Toolhack AI finds useful new AI tools and shows what each one does, who it's for, and its limits.
 Every tool here has a short original write-up, a checked link to the official site, and the matching Short.</p>
-<div class="btns"><a class="btn primary" href="{P}/tools/">Browse AI tools</a><a class="btn" href="{YT}" rel="noopener">Watch on YouTube</a><a class="btn" href="{FB}" rel="noopener">Follow on Facebook</a></div>
+<div class="btns"><a class="btn primary" href="{P}/tools/">Browse AI tools</a><a class="btn" href="{YT_SUB}" rel="noopener">Subscribe on YouTube</a><a class="btn" href="{FB}" rel="noopener">Follow on Facebook</a></div>
 </div></div>
 <div class="wrap">
 <section><h2>Latest AI tools</h2><div class="grid">{latest}</div>
@@ -262,7 +263,8 @@ def tool_page(t: dict, related: list[dict]) -> str:
     if links:
         watch.append(f'<p class="small">Watch: {" · ".join(links)}</p>')
     elif v["soon"]:
-        watch.append(f'<p class="small">The video goes live {v["soon"].strftime("%-d %B %Y, %H:%M")} UTC.</p>')
+        watch.append(f'<p class="small">The video goes live {v["soon"].strftime("%-d %B %Y, %H:%M")} UTC on '
+                     f'<a href="{YT}" rel="noopener">YouTube</a> and <a href="{FB}" rel="noopener">Facebook</a>.</p>')
     tags = "".join(f'<span class="chip">{e(x)}</span>' for x in t.get("tags", []))
     rel_html = "".join(card(r) for r in related)
     body = f"""<div class="wrap">
@@ -280,6 +282,8 @@ def tool_page(t: dict, related: list[dict]) -> str:
 <div class="box"><h2>Try it</h2>{link}</div>
 {disclose}
 {f'<div class="box"><h2>Watch</h2>{"".join(watch)}</div>' if watch else ''}
+<div class="box"><h2>Follow Toolhack AI</h2><p class="small">One new AI tool every day in under a minute.</p>
+<div class="btns"><a class="btn primary" href="{YT_SUB}" rel="noopener">Subscribe on YouTube</a><a class="btn" href="{FB}" rel="noopener">Follow on Facebook</a></div></div>
 </aside>
 </div>
 {f'<section><h2>More {e(cat_name(c))}</h2><div class="grid">{rel_html}</div></section>' if rel_html else ''}
@@ -318,7 +322,7 @@ clearly marked on the page, and it never changes what we say. See <a href="{P}/t
 links are verified to work. Mistakes can still happen: please tell us and we'll fix them.</p>
 <h2 id="contact">Contact</h2>
 <p>Corrections, tool suggestions or questions: <a href="mailto:{EMAIL}">{EMAIL}</a></p>
-<p>Follow: <a href="{YT}" rel="noopener">YouTube @toolhackaihq</a> · <a href="{FB}" rel="noopener">Facebook</a></p>
+<p>Follow: <a href="{YT_SUB}" rel="noopener">YouTube @toolhackaihq</a> · <a href="{FB}" rel="noopener">Facebook @ToolhackAIHQ</a></p>
 </div>"""
     return page("/about/", "About & Contact – Toolhack AI",
                 "Toolhack AI is an independent channel featuring one new AI tool a day. How tools are picked, "
