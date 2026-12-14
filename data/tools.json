@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "instinct-app",
+      "name": "Instinct app",
+      "title": "Instinct app: Personal AI Agent that Replies to Messages Instantly",
+      "summary": "Instinct app is a personal AI agent that replies to your messages. Use it to get instant AI-generated responses in its own app.",
+      "use_case": "Before waiting for a human reply, after Instinct drafts the answer while you type.",
+      "limitation": "Only works within the Instinct app, not across other messaging platforms.",
+      "key_points": [
+        "Instinct is a message-first personal AI agent.",
+        "It now has its own dedicated mobile app.",
+        "Generates replies directly in chat conversations.",
+        "Listed on Product Hunt as a new chatbot tool."
+      ],
+      "faq": [
+        {
+          "q": "What is Instinct app?",
+          "a": "Instinct app is a personal AI agent that replies to messages, operating primarily through its own app."
+        },
+        {
+          "q": "Who is Instinct app for?",
+          "a": "It’s aimed at anyone who wants AI‑generated responses to their messages without leaving the chat interface."
+        },
+        {
+          "q": "What are the limits of Instinct app?",
+          "a": "It currently works only inside its own app and does not integrate with external messaging services; check the official site for details."
+        }
+      ],
+      "category": "chatbot",
+      "tags": [
+        "instinct app",
+        "instinct app review",
+        "how to use instinct app",
+        "instinct app tutorial",
+        "personal ai agent",
+        "instinct review",
+        "instinct alternative",
+        "ai chatbot"
+      ],
+      "url": "https://instinct.ai/",
+      "affiliate": false,
+      "link_checked": "2026-12-14",
+      "youtube": {
+        "id": "JEmixvG48I4",
+        "publish_at": "2026-12-14T17:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1202785615506102",
+        "publish_at": "2026-12-14T17:00:00+00:00"
+      },
+      "added": "2026-12-14"
+    },
+    {
       "slug": "softsync",
       "name": "SoftSync",
       "title": "SoftSync: The All-in-One AI CRM for Business Growth",
@@ -30,7 +81,9 @@
         "id": "1507238474611090",
         "publish_at": "2026-12-14T00:00:00+00:00"
       },
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "key_points": [],
+      "faq": []
     },
     {
       "slug": "claude-duet",
@@ -61,7 +114,9 @@
         "id": "1639047917407645",
         "publish_at": "2026-12-13T20:00:00+00:00"
       },
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "key_points": [],
+      "faq": []
     },
     {
       "slug": "koyal-tts-by-plivo",
@@ -92,7 +147,9 @@
         "id": "1958111555572935",
         "publish_at": "2026-12-13T17:00:00+00:00"
       },
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "key_points": [],
+      "faq": []
     }
   ]
 }
