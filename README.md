@@ -19,6 +19,17 @@ when an affiliate programme is approved later.
 `/privacy.html` and the home page are the Google OAuth app's branding URLs: keep both paths.
 Generated HTML is committed; edit `scripts/build.py`, not the HTML.
 
+## Search engines
+
+- **Google:** add the property `https://dilshan1dilip.github.io/toolhack-ai-site/` in Search Console (URL prefix),
+  choose the "HTML tag" method, and save the code as the repo variable `GOOGLE_SITE_VERIFICATION`
+  (Settings → Secrets and variables → Actions → Variables). Run **Build site**, click Verify, then submit `sitemap.xml`.
+  `BING_SITE_VERIFICATION` works the same way for Bing Webmaster Tools.
+- **IndexNow:** after each build that changes pages, `scripts/indexnow.py` tells Bing and other IndexNow engines
+  which URLs changed. The key in `scripts/build.py` is public by design and matches `<key>.txt` at the site root.
+- **Tool pages:** "<Tool> Review" titles, a dated `Article` block, `key_points` and `faq` from `data/tools.json`
+  when present (`FAQPage` data is added with them).
+
 ## Moving to a custom domain later
 
 The site stays on `dilshan1dilip.github.io/toolhack-ai-site` until there's a domain worth owning (AdSense needs one).

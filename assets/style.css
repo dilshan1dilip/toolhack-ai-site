@@ -110,3 +110,10 @@ a.chip:hover { color: var(--text); border-color: var(--cyan); }
 .pager a span { display: block; font-size: .8rem; color: var(--muted); }
 .pager a.next { text-align: right; }
 @media (max-width: 520px) { .pager { grid-template-columns: 1fr; } .pager a.next { text-align: left; } }
+
+/* key points and FAQ on tool pages */
+.points { margin: 0; padding-left: 20px; }
+.points li { margin: 4px 0; }
+.faq { max-width: 760px; }
+.faq h3 { font-size: 1rem; margin: 16px 0 4px; }
+.faq p { margin: 0; color: var(--muted); }

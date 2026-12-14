@@ -31,6 +31,12 @@ YT = "https://www.youtube.com/@toolhackaihq"
 FB = "https://www.facebook.com/ToolhackAIHQ"
 YT_SUB = YT + "?sub_confirmation=1"     # opens the subscribe prompt
 EMAIL = "dilshan1dilip@gmail.com"
+# Search engine hooks. GOOGLE_SITE_VERIFICATION / BING_SITE_VERIFICATION are repo variables holding the code from
+# Search Console / Bing Webmaster Tools ("HTML tag" method); empty = no tag. INDEXNOW_KEY is public by design: it
+# matches <key>.txt at the site root and lets scripts/indexnow.py tell Bing and other engines which pages changed.
+GOOGLE_VERIFY = os.environ.get("GOOGLE_SITE_VERIFICATION", "").strip()
+BING_VERIFY = os.environ.get("BING_SITE_VERIFICATION", "").strip()
+INDEXNOW_KEY = "3f7d0b30ba448eb0952ff5d06fbc1daf"
 
 CATEGORIES = {
     "ai-video": ("AI Video Tools", "AI video generators and editors: text to video, auto edits, avatars and clips."),
@@ -144,6 +150,8 @@ def page(path: str, title: str, desc: str, body: str, *, nav: str = "", og_type:
     image = image or f"{BASE}/assets/og.jpg"
     ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False).replace("<", "\\u003c")}</script>'
                  for x in (jsonld or []))
+    verify = "".join(f'<meta name="{n}" content="{e(v)}">\n' for n, v in
+                     (("google-site-verification", GOOGLE_VERIFY), ("msvalidate.01", BING_VERIFY)) if v)
     links = [("Home", "/", "home"), ("AI Tools", "/tools/", "tools"), ("About", "/about/", "about")]
     navhtml = "".join(f'<a href="{P}{h}"{" aria-current=page" if k == nav else ""}>{n}</a>' for n, h, k in links)
     navhtml += f'<a href="{YT}" rel="noopener">YouTube</a><a href="{FB}" rel="noopener">Facebook</a>'
@@ -155,7 +163,7 @@ def page(path: str, title: str, desc: str, body: str, *, nav: str = "", og_type:
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{e(url)}">
-{'<meta name="robots" content="noindex">' if noindex else '<meta name="robots" content="index, follow, max-image-preview:large">'}
+{verify}{'<meta name="robots" content="noindex">' if noindex else '<meta name="robots" content="index, follow, max-image-preview:large">'}
 <meta property="og:site_name" content="{SITE}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{e(title)}">
@@ -286,7 +294,9 @@ def category(c: str, tools: list[dict], everything: list[dict]) -> str:
 </div>"""
     path = f"/tools/category/{c}/"
     ld = [crumbs_ld([("Home", "/"), ("AI Tools", "/tools/"), (name, path)])]
-    return page(path, f"{name} – Toolhack AI", f"{blurb} {len(tools)} tools reviewed in 60 seconds, with checked links.",
+    return page(path, f"New {name} ({NOW.year}), Reviewed – Toolhack AI",
+                f"{blurb} {len(tools)} new {'tool' if len(tools) == 1 else 'tools'} reviewed in 60 seconds: what each "
+                "does, best use, limits and a checked official link.",
                 body, nav="tools", jsonld=ld)
 
 
@@ -328,15 +338,26 @@ def tool_page(t: dict, related: list[dict], newer: dict | None = None, older: di
                                       f'<strong>{e(r["name"])}</strong></a>' if r else '<span></span>')
         pager = (f'<nav class="pager" aria-label="More tools">{cell(older, "← Previous tool", "prev")}'
                  f'{cell(newer, "Next tool →", "next")}</nav>')
+    points = [x for x in (t.get("key_points") or []) if isinstance(x, str) and x.strip()][:5]
+    points_html = ('<div class="box"><h2>Key points</h2><ul class="points">'
+                   + "".join(f"<li>{e(x)}</li>" for x in points) + "</ul></div>") if points else ""
+    faq = [(q.get("q", "").strip(), q.get("a", "").strip()) for q in (t.get("faq") or []) if isinstance(q, dict)]
+    faq = [(q, a) for q, a in faq if q and a][:4]
+    faq_html = ('<section class="faq"><h2>' + e(t["name"]) + ' FAQ</h2>'
+                + "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq) + "</section>") if faq else ""
+    when = live_date(t)
+    reviewed = dt.date.fromisoformat(when).strftime("%-d %B %Y")
     body = f"""<div class="wrap">
 <p class="crumbs"><a href="{P}/">Home</a> › <a href="{P}/tools/">AI Tools</a> › <a href="{P}/tools/category/{e(c)}/">{e(cat_name(c))}</a> › {e(t['name'])}</p>
-<div class="tool-head"><h1>{e(t['name'])}</h1>
+<div class="tool-head"><h1>{e(t['name'])} review</h1>
 <p class="sub">{e(t.get('title') or '')}</p>
+<p class="small">Reviewed by Toolhack AI on <time datetime="{when}">{reviewed}</time></p>
 <div class="meta"><a class="chip cat" href="{P}/tools/category/{e(c)}/">{e(cat_name(c))}</a>{tags}</div></div>
 <div class="cols" style="margin-top:20px">
 <div class="facts">
 <div class="box"><h2>What it does</h2><p>{e(t.get('summary', ''))}</p></div>
 {f'<div class="box"><h2>Best for</h2><p>{e(t["use_case"])}</p></div>' if t.get('use_case') else ''}
+{points_html}
 {f'<div class="box"><h2>Keep in mind</h2><p>{e(t["limitation"])}</p></div>' if t.get('limitation') else ''}
 </div>
 <aside class="facts">
@@ -347,6 +368,7 @@ def tool_page(t: dict, related: list[dict], newer: dict | None = None, older: di
 <div class="btns"><a class="btn primary" href="{YT_SUB}" rel="noopener">Subscribe on YouTube</a><a class="btn" href="{FB}" rel="noopener">Follow on Facebook</a></div></div>
 </aside>
 </div>
+{faq_html}
 {f'<section><h2>Related AI tools</h2><div class="grid">{rel_html}</div></section>' if rel_html else ''}
 {pager}
 <p><a href="{P}/tools/category/{e(c)}/">More {e(cat_name(c))} →</a> · <a href="{P}/tools/">{f"All {total} AI tools" if total else "All AI tools"} →</a></p>
@@ -361,9 +383,26 @@ affiliated with {e(t['name'])}.</p>
                    "name": t.get("title") or t["name"], "description": clip(t.get("summary", ""), 300),
                    "thumbnailUrl": [image], "uploadDate": (t["youtube"].get("publish_at") or live_date(t)),
                    "contentUrl": v["youtube"], "embedUrl": f"https://www.youtube.com/embed/{t['youtube']['id']}"})
-    desc = clip(f"{t['name']}: {t.get('summary', '')}", 158)
-    return page(path, f"{t['name']} – What It Does, Best Use & Official Link | Toolhack AI"[:95], desc, body,
-                nav="tools", og_type="article", image=image, jsonld=ld)
+    summary = t.get("summary", "")
+    lead = summary if summary.lower().startswith(t["name"].lower()) else f"{t['name']}: {summary}"
+    desc = clip(f"{lead} Best use, limits and the official link.", 158) if len(lead) < 110 else clip(lead, 158)
+    headline = f"{t['name']} Review: What It Does, Best Use & Limits"
+    ld.append({"@context": "https://schema.org", "@type": "Article", "headline": clip(headline, 110),
+               "description": clip(summary, 300), "datePublished": when, "dateModified": when,
+               "mainEntityOfPage": f"{BASE}{path}", "image": [image or f"{BASE}/assets/og.jpg"],
+               "author": {"@type": "Organization", "name": SITE, "url": f"{BASE}/"},
+               "publisher": {"@type": "Organization", "name": SITE,
+                             "logo": {"@type": "ImageObject", "url": f"{BASE}/assets/logo.png"}},
+               "about": {"@type": "SoftwareApplication", "name": t["name"], "applicationCategory": cat_name(c),
+                         **({"url": url} if url and not t.get("affiliate") else {})}})
+    if faq:
+        ld.append({"@context": "https://schema.org", "@type": "FAQPage",
+                   "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                                  for q, a in faq]})
+    title = f"{headline} | Toolhack AI"
+    if len(title) > 70:
+        title = f"{t['name']} Review: What It Does & Limits | Toolhack AI"
+    return page(path, title[:95], desc, body, nav="tools", og_type="article", image=image, jsonld=ld)
 
 
 def about() -> str:
@@ -543,6 +582,7 @@ def build() -> int:
     write("privacy.html", privacy())
     write("404.html", not_found())
     write(".nojekyll", "")
+    write(f"{INDEXNOW_KEY}.txt", INDEXNOW_KEY)
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
     newest = max((live_date(t) for t in tools), default=NOW.date().isoformat())
     urls = [("/", newest), ("/tools/", newest), ("/about/", "2026-12-13"), ("/terms/", "2026-12-13"),

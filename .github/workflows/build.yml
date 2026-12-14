@@ -24,6 +24,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2   # the pushed commit and its parent, to see which pages a push changed
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -33,12 +35,27 @@ jobs:
         env:
           # Repo variable SITE_BASE switches the site to a custom domain (e.g. https://www.example.com); unset = github.io
           SITE_BASE: ${{ vars.SITE_BASE || 'https://dilshan1dilip.github.io/toolhack-ai-site' }}
+          # Optional repo variables: the codes from Google Search Console / Bing Webmaster Tools ("HTML tag" method)
+          GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
+          BING_SITE_VERIFICATION: ${{ vars.BING_SITE_VERIFICATION }}
         run: python scripts/build.py
       - name: Commit changed pages
         run: |
-          git add -A -- index.html privacy.html 404.html robots.txt sitemap.xml feed.xml .nojekyll tools about terms
+          : > "$RUNNER_TEMP/changed.txt"
+          if [ "${{ github.event_name }}" = "push" ]; then   # pages that arrived already built in the push itself
+            git diff --name-only HEAD~1 HEAD >> "$RUNNER_TEMP/changed.txt" 2>/dev/null || true
+          fi
+          git add -A -- index.html privacy.html 404.html robots.txt sitemap.xml feed.xml .nojekyll tools about terms '*.txt'
           if git diff --cached --quiet; then echo "Pages already up to date."; exit 0; fi
+          git diff --cached --name-only >> "$RUNNER_TEMP/changed.txt"
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -q -m "Rebuild site pages"
           git pull -q --rebase origin main   # the pipeline may have pushed data meanwhile
           git push -q origin HEAD:main
+      - name: Tell search engines which pages changed (IndexNow)
+        env:
+          SITE_BASE: ${{ vars.SITE_BASE || 'https://dilshan1dilip.github.io/toolhack-ai-site' }}
+        run: |
+          grep -q '\.html$' "$RUNNER_TEMP/changed.txt" 2>/dev/null || { echo "No pages changed."; exit 0; }
+          sleep 60   # let GitHub Pages publish the new pages first
+          python scripts/indexnow.py "$RUNNER_TEMP/changed.txt"
