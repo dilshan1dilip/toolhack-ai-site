@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "arcjet",
+      "name": "Arcjet",
+      "title": "Arcjet AI Agent Security Platform: Block Unsafe Actions and Audit Bots",
+      "summary": "Arcjet is an AI agent runtime security platform that observes, enforces, and audits AI actions. It blocks prompt injections, unauthorized tool calls, and redacts PII for enterprise AI agents.",
+      "use_case": "A sales chatbot was about to send customer data to an external API; Arcjet intercepted the call, blocked it, and kept the data private.",
+      "limitation": "Designed for organizations with multiple AI agents; not intended for individual hobby projects.",
+      "key_points": [
+        "Observes AI agent activity across your organization.",
+        "Enforces policies on prompts, tool calls, and PII handling.",
+        "Audits and logs every action for compliance.",
+        "Detects prompt injection and blocks unauthorized calls."
+      ],
+      "faq": [
+        {
+          "q": "What is Arcjet?",
+          "a": "Arcjet is an AI agent runtime security platform that monitors, enforces policies, and audits AI actions."
+        },
+        {
+          "q": "Who is Arcjet for?",
+          "a": "Arcjet is aimed at companies that run multiple AI agents and need compliance and security controls."
+        },
+        {
+          "q": "What are the limits of Arcjet?",
+          "a": "Arcjet focuses on organizational use; it may not suit solo developers or small personal projects—check the official site for details."
+        }
+      ],
+      "category": "chatbot",
+      "tags": [
+        "arcjet",
+        "arcjet review",
+        "how to use arcjet",
+        "arcjet tutorial",
+        "ai agent security",
+        "arcjet alternative",
+        "ai security",
+        "ai agent runtime"
+      ],
+      "url": "https://arcjet.com/",
+      "affiliate": false,
+      "link_checked": "2026-12-14",
+      "youtube": {
+        "id": "VYoCTWdmlFA",
+        "publish_at": "2026-12-14T20:00:00+00:00"
+      },
+      "facebook": {
+        "id": "4602117870117475",
+        "publish_at": "2026-12-14T20:00:00+00:00"
+      },
+      "added": "2026-12-14"
+    },
+    {
       "slug": "softsync",
       "name": "SoftSync",
       "title": "SoftSync: The All-in-One AI CRM for Business Growth",
