@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "heygen",
+      "name": "HeyGen",
+      "title": "HeyGen Hack: AI Video Translator Dubs Any Video",
+      "summary": "HeyGen is an AI video platform featuring the HeyGen video translator for dubbing content. Use it to translate YouTube videos and courses into over 175 languages with lip-sync technology.",
+      "use_case": "Solo creators and companies who want to localize existing videos across international audiences without reshooting.",
+      "limitation": "Check the official HeyGen website for usage limits and translation credits on your specific plan.",
+      "key_points": [
+        "Translates video audio into over 175 languages and dialects with voice preservation.",
+        "Synchronizes avatar lip movements to match translated words in real time.",
+        "Personal Avatar 6 creates consistent character models across wide, medium, and close-up frames.",
+        "Generates videos from pasted YouTube links or uploaded video files."
+      ],
+      "faq": [
+        {
+          "q": "What is HeyGen?",
+          "a": "HeyGen is an AI video creation platform that generates realistic personal avatars and translates spoken videos into multiple languages."
+        },
+        {
+          "q": "Who is the HeyGen video translator for?",
+          "a": "It is built for creators, educators, and businesses looking to localize their video library into over 175 languages without hiring voice actors."
+        },
+        {
+          "q": "What are the limits of HeyGen?",
+          "a": "Translation processing and video export lengths depend on your plan, so check the official HeyGen site for specific limits."
+        }
+      ],
+      "category": "ai-video",
+      "tags": [
+        "heygen",
+        "heygen review",
+        "how to use heygen",
+        "heygen tutorial",
+        "heygen video translator",
+        "heygen alternative",
+        "ai video translator",
+        "video dubbing ai"
+      ],
+      "url": "https://www.heygen.com/",
+      "affiliate": false,
+      "link_checked": "2026-12-14",
+      "youtube": {
+        "id": "VsLU8qNPU5E",
+        "publish_at": "2026-12-15T00:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1470883691312016",
+        "publish_at": "2026-12-15T00:00:00+00:00"
+      },
+      "added": "2026-12-14"
+    },
+    {
       "slug": "arcjet",
       "name": "Arcjet",
       "title": "Arcjet AI Agent Security Platform: Block Unsafe Actions and Audit Bots",
