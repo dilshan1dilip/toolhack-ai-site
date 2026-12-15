@@ -2,6 +2,56 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "capcut",
+      "name": "CapCut",
+      "title": "CapCut Auto Captions Trick: Timed Video Subtitles",
+      "summary": "CapCut auto captions convert spoken dialogue in your video into synchronized text. Generate subtitles in multiple languages and style them using built-in font templates. Check the official site to test the caption tools.",
+      "use_case": "Social media creators who want to add synchronized subtitles to talking-head videos without transcribing lines manually.",
+      "limitation": "Transcription accuracy relies on clear spoken audio, meaning noisy background environments will require manual text editing.",
+      "key_points": [
+        "Video and photo editor available on desktop, mobile, and web browsers.",
+        "Generates automatic subtitles and captions directly from video speech tracks.",
+        "Includes one-click background removal and text-to-speech across 40+ languages."
+      ],
+      "faq": [
+        {
+          "q": "What is CapCut?",
+          "a": "CapCut is a video and photo editing application that offers automated tools like auto captions, background removal, and text-to-speech."
+        },
+        {
+          "q": "Who is CapCut for?",
+          "a": "It is built for social media creators and video editors producing content for channels like YouTube and Instagram."
+        },
+        {
+          "q": "What are the limits of CapCut?",
+          "a": "Audio transcription accuracy depends on speech clarity, and available features vary by platform. Visit the official website for current feature and plan details."
+        }
+      ],
+      "category": "ai-video",
+      "tags": [
+        "capcut",
+        "capcut review",
+        "how to use capcut",
+        "capcut tutorial",
+        "capcut auto captions",
+        "capcut alternative",
+        "auto caption generator",
+        "ai video editor"
+      ],
+      "url": "https://www.capcut.com/",
+      "affiliate": false,
+      "link_checked": "2026-12-15",
+      "youtube": {
+        "id": "QYrwbgS7y4E",
+        "publish_at": "2026-12-16T00:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1859624642094144",
+        "publish_at": "2026-12-16T00:00:00+00:00"
+      },
+      "added": "2026-12-15"
+    },
+    {
       "slug": "lumier",
       "name": "Lumier",
       "title": "Lumier AI Video Studio: Create Studio‑Quality Videos by Chat",
