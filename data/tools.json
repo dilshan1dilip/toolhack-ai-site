@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "lumier",
+      "name": "Lumier",
+      "title": "Lumier AI Video Studio: Create Studio‑Quality Videos by Chat",
+      "summary": "Lumier is an AI video studio that creates and edits studio-quality videos through chat. Use it to turn a product brief or travel vlog idea into a ready‑to‑post video in minutes.",
+      "use_case": "Turn a travel vlog idea into a polished, screen‑ready video in minutes, replacing hours of manual stitching.",
+      "limitation": "The AI follows the prompts you give, so vague instructions can limit the quality of the output.",
+      "key_points": [
+        "Creates ads, content, and stories that feel studio‑made in minutes",
+        "All video creation and editing happens through chat or voice commands",
+        "Adds voice, music, captions and cuts for every screen size",
+        "You can take full control in the timeline after AI generation"
+      ],
+      "faq": [
+        {
+          "q": "What is Lumier?",
+          "a": "Lumier is an agentic video studio that lets you create and edit studio‑quality videos by chatting with the AI."
+        },
+        {
+          "q": "Who is Lumier for?",
+          "a": "It’s aimed at ambitious creators, brands, and agencies who need fast, high‑quality video content."
+        },
+        {
+          "q": "What are the limits of Lumier?",
+          "a": "The tool depends on clear prompts; vague instructions may produce less accurate results. Check the official site for more details."
+        }
+      ],
+      "category": "ai-video",
+      "tags": [
+        "lumier",
+        "lumier review",
+        "how to use lumier",
+        "lumier tutorial",
+        "lumier alternative",
+        "ai video studio",
+        "ai video editor",
+        "video creation ai"
+      ],
+      "url": "https://lumier.ai/",
+      "affiliate": false,
+      "link_checked": "2026-12-15",
+      "youtube": {
+        "id": "qJ-XumlaAtI",
+        "publish_at": "2026-12-15T17:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1993295882033432",
+        "publish_at": "2026-12-15T17:00:00+00:00"
+      },
+      "added": "2026-12-15"
+    },
+    {
       "slug": "heygen",
       "name": "HeyGen",
       "title": "HeyGen Hack: AI Video Translator Dubs Any Video",
