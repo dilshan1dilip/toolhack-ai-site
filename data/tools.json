@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "descript",
+      "name": "Descript",
+      "title": "Descript Audio Repair Hack: Fix Bad Cuts Fast",
+      "summary": "Descript is an AI video and audio editor featuring Descript audio repair to fix tone mismatches. Creators can repair dialogue and remove background noise without re-recording audio.",
+      "use_case": "Podcasters and video editors who need to smooth out mismatched cuts, lackluster delivery, or background noise without booking a re-recording session.",
+      "limitation": "Advanced features and usage limits depend on your specific subscription plan, so check the official site for current tier details.",
+      "key_points": [
+        "Edits video and audio through a text-based interface where editing text edits the media.",
+        "Regenerate recreates speaker voices to fix tone mismatches across clunky cuts.",
+        "Eliminates intrusive background audio like barking dogs and leaf blowers.",
+        "Underlord AI assistant automates clips, show notes, and complex video edits."
+      ],
+      "faq": [
+        {
+          "q": "What is Descript?",
+          "a": "Descript is an AI video and audio editor that lets you record, transcribe, edit, and publish in a text-based workflow."
+        },
+        {
+          "q": "What is Descript audio repair?",
+          "a": "Descript's audio repair feature, Regenerate, uses AI to fix mismatched tones between cuts and remove unwanted background noises."
+        },
+        {
+          "q": "How much does Descript cost?",
+          "a": "Descript offers different plan tiers based on your production needs; visit the official website for current pricing details."
+        }
+      ],
+      "category": "ai-video",
+      "tags": [
+        "descript",
+        "descript ai",
+        "descript review",
+        "how to use descript",
+        "descript tutorial",
+        "descript audio repair",
+        "descript alternative",
+        "descript regenerate"
+      ],
+      "url": "https://www.descript.com/",
+      "affiliate": false,
+      "link_checked": "2026-12-16",
+      "youtube": {
+        "id": "61gzk_qApMs",
+        "publish_at": "2026-12-17T00:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1541838214500747",
+        "publish_at": "2026-12-17T00:00:00+00:00"
+      },
+      "added": "2026-12-16"
+    },
+    {
       "slug": "ctrlops-2-0",
       "name": "CtrlOps 2.0",
       "title": "CtrlOps 2.0 AI server management with one‑click deploys",
