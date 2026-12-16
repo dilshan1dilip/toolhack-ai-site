@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "ctrlops-2-0",
+      "name": "CtrlOps 2.0",
+      "title": "CtrlOps 2.0 AI server management with one‑click deploys",
+      "summary": "CtrlOps 2.0 is an AI server management tool that lets you control Linux servers with natural language. Use it to deploy Docker containers or run commands without typing any code.",
+      "use_case": "Type ‘deploy my blog’, and CtrlOps builds the Docker container, pushes it, and starts it with one click.",
+      "limitation": "Runs locally only; you must install the desktop app on each admin machine.",
+      "key_points": [
+        "Describe tasks in plain English and the AI generates the commands.",
+        "Each command is shown for review before it runs.",
+        "Credentials stay on your machine; no agents are installed.",
+        "One‑click deployments and real‑time monitoring are built in."
+      ],
+      "faq": [
+        {
+          "q": "What is CtrlOps?",
+          "a": "CtrlOps is an AI‑powered desktop app that lets you manage Linux servers and Docker containers by describing tasks in plain English."
+        },
+        {
+          "q": "Who is CtrlOps for?",
+          "a": "It’s designed for engineers and system administrators who prefer not to write shell commands."
+        },
+        {
+          "q": "What are the limits of CtrlOps?",
+          "a": "The tool runs locally, requiring installation on each machine, and offers a 14‑day trial; see the official site for full details."
+        }
+      ],
+      "category": "other",
+      "tags": [
+        "ctrlops",
+        "ctrlops ai",
+        "ctrlops 2.0",
+        "ctrlops review",
+        "how to use ctrlops",
+        "ctrlops tutorial",
+        "ai server management",
+        "ctrlops alternative"
+      ],
+      "url": "https://ctrlops.io/",
+      "affiliate": false,
+      "link_checked": "2026-12-16",
+      "youtube": {
+        "id": "67NzqhZBGRw",
+        "publish_at": "2026-12-16T17:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1589435516278272",
+        "publish_at": "2026-12-16T17:00:00+00:00"
+      },
+      "added": "2026-12-16"
+    },
+    {
       "slug": "capcut",
       "name": "CapCut",
       "title": "CapCut Auto Captions Trick: Timed Video Subtitles",
