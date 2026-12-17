@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "claude",
+      "name": "Claude",
+      "title": "Claude Task Automation Hack: Turn Ideas into Decks Instantly",
+      "summary": "Claude is an AI chatbot that can automate tasks for you. Ask Claude to create a presentation from a brief outline and get a ready deck in seconds.",
+      "use_case": "Professionals who need quick presentation drafts for client pitches benefit most.",
+      "limitation": "Claude follows the exact prompt you give, so vague instructions produce vague results; check the official site for plan limits.",
+      "key_points": [
+        "Claude can turn ideas into decks, spreadsheets, prototypes, and financial models.",
+        "It works as a proactive agent that picks up tasks you hand it.",
+        "You can ask Claude to mine data, pull information, or draft documents.",
+        "Claude helps keep up with meetings and organizes customer feedback."
+      ],
+      "faq": [
+        {
+          "q": "What is Claude?",
+          "a": "Claude is an AI assistant chatbot designed to handle tasks like creating decks, spreadsheets, and prototypes."
+        },
+        {
+          "q": "Who is Claude for?",
+          "a": "Claude helps professionals who want to offload routine work and turn ideas into polished outputs."
+        },
+        {
+          "q": "What are the limits of Claude?",
+          "a": "Claude follows the prompt you give; vague instructions yield vague results. Check the official site for plan limits."
+        }
+      ],
+      "category": "chatbot",
+      "tags": [
+        "claude",
+        "claude ai",
+        "claude review",
+        "how to use claude",
+        "claude tutorial",
+        "claude task automation",
+        "claude alternative",
+        "ai chatbot"
+      ],
+      "url": "https://claude.com/product/overview",
+      "affiliate": false,
+      "link_checked": "2026-12-17",
+      "youtube": {
+        "id": "SVgMklSSi1A",
+        "publish_at": "2026-12-18T00:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1176129955283862",
+        "publish_at": "2026-12-18T00:00:00+00:00"
+      },
+      "added": "2026-12-17"
+    },
+    {
       "slug": "clueso-ai",
       "name": "Clueso AI",
       "title": "Clueso AI: AI video editor that creates videos from chat",
