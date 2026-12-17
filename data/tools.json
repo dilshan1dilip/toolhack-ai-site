@@ -2,6 +2,56 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "clueso-ai",
+      "name": "Clueso AI",
+      "title": "Clueso AI: AI video editor that creates videos from chat",
+      "summary": "Clueso AI is an AI video editor that lets you create, edit, and translate videos by chatting. Use it to turn raw product demos into polished launch videos without any editing experience.",
+      "use_case": "Upload a raw product demo, describe the intro and captions in chat, and receive a polished launch video in minutes.",
+      "limitation": "Only supports English language input and requires an internet connection.",
+      "key_points": [
+        "Create, edit, translate, and keep videos up to date via chat",
+        "No editing or design experience required",
+        "Trusted by thousands of startups and global enterprises"
+      ],
+      "faq": [
+        {
+          "q": "What is Clueso AI?",
+          "a": "Clueso AI is an AI video editor that lets you create, edit, translate, and update videos by describing changes in chat."
+        },
+        {
+          "q": "Who is Clueso AI for?",
+          "a": "It’s built for marketing teams, product demo creators, training and internal communication teams, and anyone without editing experience."
+        },
+        {
+          "q": "What are the limits of Clueso AI?",
+          "a": "It currently works best with English input and needs an internet connection; check the official site for any pricing details."
+        }
+      ],
+      "category": "ai-video",
+      "tags": [
+        "clueso ai",
+        "clueso ai review",
+        "how to use clueso ai",
+        "clueso ai tutorial",
+        "ai video editor",
+        "clueso ai alternative",
+        "video editing ai",
+        "ai video creation"
+      ],
+      "url": "https://www.clueso.io/",
+      "affiliate": false,
+      "link_checked": "2026-12-17",
+      "youtube": {
+        "id": "DqFpeDAnRsk",
+        "publish_at": "2026-12-17T17:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1645380750100272",
+        "publish_at": "2026-12-17T17:00:00+00:00"
+      },
+      "added": "2026-12-17"
+    },
+    {
       "slug": "descript",
       "name": "Descript",
       "title": "Descript Audio Repair Hack: Fix Bad Cuts Fast",
