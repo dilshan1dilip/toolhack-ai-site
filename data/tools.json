@@ -2,6 +2,56 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "elevenlabs",
+      "name": "ElevenLabs",
+      "title": "ElevenLabs Voice Cloning Hack: Speak 29 Languages in Seconds",
+      "summary": "ElevenLabs voice cloning creates an accurate digital replica of your speech from a short audio sample. You can generate natural voiceovers in 29 languages for podcasts and videos. Check the official site for details on voice cloning features.",
+      "use_case": "Podcasters and video creators who want to localize spoken content into 29 languages using a clone of their own voice.",
+      "limitation": "Instant clones capture basic tone from short samples, but capturing unique vocal traits and accents requires professional voice cloning.",
+      "key_points": [
+        "Instant voice cloning creates a digital voice replica using only a few seconds of sample audio.",
+        "Supports multilingual voice generation across 29 languages from a single cloned voice.",
+        "Professional Voice Cloning is available to accurately capture complex accents and subtle vocal traits."
+      ],
+      "faq": [
+        {
+          "q": "What is ElevenLabs?",
+          "a": "ElevenLabs is a voice AI platform offering text-to-speech, voice cloning, and audio dubbing in dozens of languages."
+        },
+        {
+          "q": "How does ElevenLabs voice cloning work?",
+          "a": "You upload a short audio sample of your voice, and the system generates speech from text that sounds like you."
+        },
+        {
+          "q": "What are the limits of ElevenLabs voice cloning?",
+          "a": "Instant cloning works from seconds of audio, but deep accent replication requires professional cloning. Check the official site for plan details."
+        }
+      ],
+      "category": "voice",
+      "tags": [
+        "elevenlabs",
+        "elevenlabs ai",
+        "elevenlabs review",
+        "how to use elevenlabs",
+        "elevenlabs tutorial",
+        "elevenlabs voice cloning",
+        "elevenlabs alternative",
+        "ai voice cloning"
+      ],
+      "url": "https://elevenlabs.io/text-to-speech",
+      "affiliate": false,
+      "link_checked": "2026-12-18",
+      "youtube": {
+        "id": "zo63CYZLda4",
+        "publish_at": "2026-12-19T00:00:00+00:00"
+      },
+      "facebook": {
+        "id": "2853329898402177",
+        "publish_at": "2026-12-19T00:00:00+00:00"
+      },
+      "added": "2026-12-18"
+    },
+    {
       "slug": "wandeo",
       "name": "Wandeo",
       "title": "Wandeo AI Video Director: Create Product Videos from a Link",
