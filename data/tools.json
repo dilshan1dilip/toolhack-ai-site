@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "wandeo",
+      "name": "Wandeo",
+      "title": "Wandeo AI Video Director: Create Product Videos from a Link",
+      "summary": "Wandeo is an AI video director that turns product links or text prompts into finished videos. It writes scripts, captures footage, adds voiceovers, and edits product walkthroughs without a manual timeline. See official details at the link provided.",
+      "use_case": "Creating a product launch film or software walkthrough directly from a website URL or documentation without manual timeline editing.",
+      "limitation": "Tailored specifically for product walkthroughs and launch videos rather than live-action creative storytelling.",
+      "key_points": [
+        "Generates complete videos from a website URL, GitHub repo, documents, or a single text sentence.",
+        "Handles research, scripting, footage recording, voiceover, music, and editing automatically.",
+        "Supports custom voice cloning and audio dubbing across multiple languages.",
+        "Created by the team behind Awesome Screenshot."
+      ],
+      "faq": [
+        {
+          "q": "What is Wandeo?",
+          "a": "Wandeo is an AI video director that produces finished product videos and walkthroughs from links, files, or short prompts."
+        },
+        {
+          "q": "Who is Wandeo for?",
+          "a": "It is designed for creators and software teams who need launch films and feature walkthroughs without filming or editing manually."
+        },
+        {
+          "q": "What inputs can you use with Wandeo?",
+          "a": "You can start by providing a website link, a GitHub repository, project documentation, uploaded assets, or a single sentence brief."
+        }
+      ],
+      "category": "ai-video",
+      "tags": [
+        "wandeo",
+        "wandeo ai",
+        "wandeo review",
+        "how to use wandeo",
+        "wandeo tutorial",
+        "ai video director",
+        "wandeo alternative",
+        "ai video generator"
+      ],
+      "url": "https://wandeo.ai/",
+      "affiliate": false,
+      "link_checked": "2026-12-18",
+      "youtube": {
+        "id": "BMXWwMdT_u4",
+        "publish_at": "2026-12-18T17:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1179951371172977",
+        "publish_at": "2026-12-18T17:00:00+00:00"
+      },
+      "added": "2026-12-18"
+    },
+    {
       "slug": "claude",
       "name": "Claude",
       "title": "Claude Task Automation Hack: Turn Ideas into Decks Instantly",
