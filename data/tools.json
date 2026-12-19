@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "heedeo",
+      "name": "Heedeo",
+      "title": "Heedeo: Account fraud prevention tool that stops free trial abuse",
+      "summary": "Heedeo is an account fraud prevention tool that recognises every visitor and flags suspicious ones. It helps stop free trial abuse and fake sign‑ups for AI services.",
+      "use_case": "Before: fake accounts overload your free tier; after: Heedeo flags them, leaving only real users.",
+      "limitation": "Heedeo only flags visitors; you must decide how to block them, and it works only on web traffic.",
+      "key_points": [
+        "Recognises every visitor and flags suspicious ones.",
+        "Targets free trial abuse and account fraud for AI services.",
+        "Uses AI to detect malicious agents like fake sign‑ups.",
+        "Provides alerts so you can block untrusted users."
+      ],
+      "faq": [
+        {
+          "q": "What is Heedeo?",
+          "a": "Heedeo is an AI‑driven account fraud prevention tool that recognises visitors and flags suspicious activity."
+        },
+        {
+          "q": "Who is Heedeo for?",
+          "a": "It’s for companies offering free trials or free tiers who need to stop fake sign‑ups."
+        },
+        {
+          "q": "What are the limits of Heedeo?",
+          "a": "Heedeo only flags visitors; you must handle blocking yourself, and it works on web traffic only."
+        }
+      ],
+      "category": "other",
+      "tags": [
+        "heedeo",
+        "heedeo ai",
+        "heedeo review",
+        "how to use heedeo",
+        "heedeo tutorial",
+        "account fraud prevention",
+        "heedeo alternative",
+        "ai fraud detection"
+      ],
+      "url": "https://heedeo.com/",
+      "affiliate": false,
+      "link_checked": "2026-12-19",
+      "youtube": {
+        "id": "0BFQmuK0Ymo",
+        "publish_at": "2026-12-19T17:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1173260255455811",
+        "publish_at": "2026-12-19T17:00:00+00:00"
+      },
+      "added": "2026-12-19"
+    },
+    {
       "slug": "elevenlabs",
       "name": "ElevenLabs",
       "title": "ElevenLabs Voice Cloning Hack: Speak 29 Languages in Seconds",
