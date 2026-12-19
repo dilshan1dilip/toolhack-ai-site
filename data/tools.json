@@ -2,6 +2,56 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "suno",
+      "name": "Suno",
+      "title": "Suno Voice Cloning Hack: Make Your Voice Sing Any Song",
+      "summary": "Suno voice cloning lets creators turn a short vocal recording into original singing tracks. Use your own voice to generate songs across different styles without recording full takes. Check their website for feature availability and plan limits.",
+      "use_case": "Songwriters and creators who want to hear their own voice sing original lyrics in any musical genre without booking studio time.",
+      "limitation": "Full arrangement control requires using the browser-based studio DAW, and advanced voice features may depend on your plan.",
+      "key_points": [
+        "Generates complete songs from text prompts, written lyrics, or short voice recordings.",
+        "Includes a browser-based studio DAW for editing, arranging, and mixing tracks.",
+        "Provides built-in audio features like stem separation, track remixing, and vocal personas."
+      ],
+      "faq": [
+        {
+          "q": "What is Suno?",
+          "a": "Suno is an AI music platform that generates complete songs with instruments and vocals from text prompts, lyrics, or audio inputs."
+        },
+        {
+          "q": "Who is Suno for?",
+          "a": "It is built for creators, songwriters, and producers looking to draft music, remix tracks, or test song ideas in a browser."
+        },
+        {
+          "q": "What are the limits of Suno?",
+          "a": "Access to specific model versions, vocal cloning tools, and advanced studio features depends on your account, so visit the official website for current plan limits."
+        }
+      ],
+      "category": "other",
+      "tags": [
+        "suno",
+        "suno ai",
+        "suno review",
+        "how to use suno",
+        "suno tutorial",
+        "suno voice cloning",
+        "suno voice",
+        "ai music generator"
+      ],
+      "url": "https://suno.com/",
+      "affiliate": false,
+      "link_checked": "2026-12-19",
+      "youtube": {
+        "id": "YZZijz9Jsn0",
+        "publish_at": "2026-12-20T00:00:00+00:00"
+      },
+      "facebook": {
+        "id": "2636486980168255",
+        "publish_at": "2026-12-20T00:00:00+00:00"
+      },
+      "added": "2026-12-19"
+    },
+    {
       "slug": "heedeo",
       "name": "Heedeo",
       "title": "Heedeo: Account fraud prevention tool that stops free trial abuse",
