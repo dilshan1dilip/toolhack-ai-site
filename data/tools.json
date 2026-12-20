@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "gemini",
+      "name": "Gemini",
+      "title": "Gemini Document Summarizer Trick: Get Quick Summaries",
+      "summary": "Gemini is a chatbot that can summarize uploaded documents using AI. Upload a research PDF and ask Gemini for a concise synthesis.",
+      "use_case": "Students and researchers who need to digest long papers quickly.",
+      "limitation": "Large files may hit Gemini’s upload size limits; check the official site for details.",
+      "key_points": [
+        "Gemini can summarize uploaded long documents into concise syntheses.",
+        "It also assists with coding tasks and generating blog outlines.",
+        "Future 'Gems' feature will let users customize Gemini with specific instructions.",
+        "Gemini aims to save time across productivity, creativity, and curiosity."
+      ],
+      "faq": [
+        {
+          "q": "What is Gemini?",
+          "a": "Gemini is Google’s AI chatbot that can answer prompts, summarize documents, help with coding, and generate creative ideas."
+        },
+        {
+          "q": "Who is Gemini for?",
+          "a": "It’s useful for anyone needing quick research summaries, coding assistance, or content brainstorming, such as students, developers, and writers."
+        },
+        {
+          "q": "What are the limits of Gemini?",
+          "a": "Current limits on file size and usage aren’t detailed publicly; check the official site for plan restrictions."
+        }
+      ],
+      "category": "chatbot",
+      "tags": [
+        "gemini",
+        "gemini ai",
+        "gemini review",
+        "how to use gemini",
+        "gemini tutorial",
+        "gemini document summarizer",
+        "gemini summarizer",
+        "gemini hack"
+      ],
+      "url": "https://gemini.google/overview/",
+      "affiliate": false,
+      "link_checked": "2026-12-20",
+      "youtube": {
+        "id": "u6XkQ3CCERc",
+        "publish_at": "2026-12-21T00:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1606274489225657",
+        "publish_at": "2026-12-21T00:00:00+00:00"
+      },
+      "added": "2026-12-20"
+    },
+    {
       "slug": "snap-by-brila",
       "name": "Snap by Brila",
       "title": "Snap by Brila AI Website Builder: Create a Site from One Video",
