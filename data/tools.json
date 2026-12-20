@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "snap-by-brila",
+      "name": "Snap by Brila",
+      "title": "Snap by Brila AI Website Builder: Create a Site from One Video",
+      "summary": "Snap by Brila is an AI website builder that creates a site from a single video of your business. Upload a short video of your shop and it generates a ready‑to‑publish website using your Google Maps reviews.",
+      "use_case": "Upload a 30‑second video tour of your store; the tool instantly creates a polished website with product listings, hours, and a contact form.",
+      "limitation": "Designed for local businesses with existing Google Maps reviews; not suited for large e‑commerce sites.",
+      "key_points": [
+        "Generates a complete website from one business video.",
+        "Leverages existing Google Maps reviews for site messaging.",
+        "No‑code, AI‑powered, creates pages instantly.",
+        "Targets small local businesses."
+      ],
+      "faq": [
+        {
+          "q": "What is Snap by Brila?",
+          "a": "Snap by Brila is an AI website builder that creates a site from a single video and uses your Google Maps reviews."
+        },
+        {
+          "q": "Who is Snap by Brila for?",
+          "a": "It’s aimed at small local businesses that have Google Maps reviews and want a quick, no‑code website."
+        },
+        {
+          "q": "What are the limits of Snap by Brila?",
+          "a": "It works best with local businesses and may not fit larger e‑commerce sites; check the official site for details."
+        }
+      ],
+      "category": "ai-video",
+      "tags": [
+        "snap",
+        "snap ai",
+        "snap by brila",
+        "snap review",
+        "how to use snap",
+        "snap tutorial",
+        "ai website builder",
+        "snap by brila review"
+      ],
+      "url": "https://brila.ai/",
+      "affiliate": false,
+      "link_checked": "2026-12-20",
+      "youtube": {
+        "id": "LbHa_oS2ERs",
+        "publish_at": "2026-12-20T17:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1157642790207841",
+        "publish_at": "2026-12-20T17:00:00+00:00"
+      },
+      "added": "2026-12-20"
+    },
+    {
       "slug": "suno",
       "name": "Suno",
       "title": "Suno Voice Cloning Hack: Make Your Voice Sing Any Song",
