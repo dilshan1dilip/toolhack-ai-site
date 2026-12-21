@@ -2,6 +2,56 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "heygen-identity-vault",
+      "name": "HeyGen Identity Vault",
+      "title": "HeyGen Identity Vault: AI Avatar Protection to Guard Your Face",
+      "summary": "HeyGen Identity Vault is an AI avatar protection tool that safeguards your likeness. It creates a verified personal avatar and blocks attempts to generate unauthorized copies of your face.",
+      "use_case": "Upload a photo, get a verified personal avatar, and prevent anyone else from cloning your face on HeyGen.",
+      "limitation": "It only works within HeyGen's platform.",
+      "key_points": [
+        "Verified Personal Avatar automatically protects your likeness on HeyGen.",
+        "System detects and blocks unauthorized avatar creation attempts.",
+        "84% of people couldn't tell the AI avatar from the real person in a Turing test."
+      ],
+      "faq": [
+        {
+          "q": "What is HeyGen Identity Vault?",
+          "a": "HeyGen Identity Vault is an AI video tool that protects your likeness by creating a verified personal avatar and blocking unauthorized avatar creation."
+        },
+        {
+          "q": "Who is HeyGen Identity Vault for?",
+          "a": "It’s for anyone who wants to prevent their face from being used in AI‑generated avatars without permission."
+        },
+        {
+          "q": "What are the limits of HeyGen Identity Vault?",
+          "a": "It only protects likenesses within the HeyGen platform; copies made elsewhere aren’t blocked. Check the official site for full details."
+        }
+      ],
+      "category": "ai-video",
+      "tags": [
+        "heygen identity vault",
+        "heygen identity vault ai",
+        "heygen identity vault review",
+        "how to use heygen identity vault",
+        "heygen identity vault tutorial",
+        "heygen alternative",
+        "ai avatar protection",
+        "ai video tool"
+      ],
+      "url": "https://www.heygen.com/identity-vault",
+      "affiliate": false,
+      "link_checked": "2026-12-21",
+      "youtube": {
+        "id": "I_AFOvktrXs",
+        "publish_at": "2026-12-21T17:00:00+00:00"
+      },
+      "facebook": {
+        "id": "2107703123253388",
+        "publish_at": "2026-12-21T17:00:00+00:00"
+      },
+      "added": "2026-12-21"
+    },
+    {
       "slug": "gemini",
       "name": "Gemini",
       "title": "Gemini Document Summarizer Trick: Get Quick Summaries",
