@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "synthesia",
+      "name": "Synthesia",
+      "title": "Synthesia Glossary Trick: AI Video Platform Keeps Terms Consistent",
+      "summary": "Synthesia is an AI video platform that offers glossary controls for consistent terminology across languages. Use it to generate multilingual product videos that keep brand names accurate in every translation.",
+      "use_case": "Marketers creating multilingual product videos need consistent brand terminology across languages.",
+      "limitation": "Glossary controls are only available on paid plans; check Synthesia for plan limits.",
+      "key_points": [
+        "Generates studio‑quality videos from docs, PowerPoints or URLs in minutes.",
+        "Supports 140+ languages with AI avatars and voiceovers.",
+        "Glossary controls keep names, terms and pronunciation consistent across translations.",
+        "Built‑in analytics show video performance and enable automatic updates."
+      ],
+      "faq": [
+        {
+          "q": "What is Synthesia?",
+          "a": "Synthesia is an AI video platform that lets businesses create studio‑quality videos with avatars, voiceovers and translation."
+        },
+        {
+          "q": "Who is Synthesia for?",
+          "a": "It’s used by companies for training, communication and marketing, trusted by many Fortune 100 firms."
+        },
+        {
+          "q": "What are the limits of Synthesia?",
+          "a": "Feature availability like glossary controls depends on your subscription plan; check the official site for details."
+        }
+      ],
+      "category": "ai-video",
+      "tags": [
+        "synthesia",
+        "synthesia ai",
+        "synthesia review",
+        "how to use synthesia",
+        "synthesia tutorial",
+        "synthesia glossary controls",
+        "ai video platform",
+        "ai video generator"
+      ],
+      "url": "https://www.synthesia.io/",
+      "affiliate": false,
+      "link_checked": "2026-12-21",
+      "youtube": {
+        "id": "MNM9TtyvY7I",
+        "publish_at": "2026-12-22T00:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1580286687267079",
+        "publish_at": "2026-12-22T00:00:00+00:00"
+      },
+      "added": "2026-12-21"
+    },
+    {
       "slug": "heygen-identity-vault",
       "name": "HeyGen Identity Vault",
       "title": "HeyGen Identity Vault: AI Avatar Protection to Guard Your Face",
