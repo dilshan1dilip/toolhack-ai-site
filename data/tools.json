@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "tinct-ai",
+      "name": "Tinct AI",
+      "title": "Tinct AI: personalized landing pages that match each ad",
+      "summary": "Tinct AI is an AI tool that creates personalized pages for each ad, segment, and account. It generates on‑brand landing pages that match your campaign’s look and copy.",
+      "use_case": "A Facebook ad for a new sneaker currently leads to a generic landing page; Tinct generates a unique page that mirrors the ad’s colors, copy, and offers for each target audience.",
+      "limitation": "Requires an existing website and campaign assets to feed the AI.",
+      "key_points": [
+        "Creates a unique page for each ad, segment, and account.",
+        "AI drafts the page using your site and campaign content.",
+        "Changes are made via a single line in chat.",
+        "Integrates with your existing tech stack."
+      ],
+      "faq": [
+        {
+          "q": "What is Tinct AI?",
+          "a": "Tinct AI is a tool that builds on‑brand, personalized landing pages for each ad, segment, and account."
+        },
+        {
+          "q": "Who is Tinct AI for?",
+          "a": "It’s aimed at marketers who run campaigns and want a custom page per ad without manual building."
+        },
+        {
+          "q": "What are the limits of Tinct AI?",
+          "a": "It works only if you already have a website and campaign assets to provide."
+        }
+      ],
+      "category": "business",
+      "tags": [
+        "tinct ai",
+        "tinct ai review",
+        "how to use tinct ai",
+        "tinct ai tutorial",
+        "personalized page",
+        "tinct review",
+        "tinct alternative",
+        "personalized pages"
+      ],
+      "url": "https://www.tinct.ai/",
+      "affiliate": false,
+      "link_checked": "2026-12-22",
+      "youtube": {
+        "id": "l-l3WQK-noE",
+        "publish_at": "2026-12-22T17:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1530433992282219",
+        "publish_at": "2026-12-22T17:00:00+00:00"
+      },
+      "added": "2026-12-22"
+    },
+    {
       "slug": "synthesia",
       "name": "Synthesia",
       "title": "Synthesia Glossary Trick: AI Video Platform Keeps Terms Consistent",
