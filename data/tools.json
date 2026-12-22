@@ -53,6 +53,57 @@
       "added": "2026-12-22"
     },
     {
+      "slug": "notion-ai",
+      "name": "Notion AI",
+      "title": "Notion AI Custom Agents Hack: Auto‑populate Databases",
+      "summary": "Notion AI is an AI productivity tool that offers custom agents to automate tasks. Use it to generate and fill Notion databases from a single prompt.",
+      "use_case": "Project managers who need to turn task lists into structured Notion databases quickly.",
+      "limitation": "Works only in Notion workspaces that have AI enabled; large tables may need manual tweaks.",
+      "key_points": [
+        "Custom Agents can build, edit, and take action inside Notion.",
+        "AI Meeting Notes captures meeting details automatically.",
+        "Enterprise Search finds answers across all connected apps.",
+        "AI can generate docs and autofill databases."
+      ],
+      "faq": [
+        {
+          "q": "What is Notion AI?",
+          "a": "Notion AI is an AI assistant inside Notion that can search, generate, analyze, and chat."
+        },
+        {
+          "q": "Who is Notion AI for?",
+          "a": "It serves individuals for personal projects and teams for collaborative work."
+        },
+        {
+          "q": "What are the limits of Notion AI?",
+          "a": "Check the official site for plan limits; features depend on your Notion subscription."
+        }
+      ],
+      "category": "productivity",
+      "tags": [
+        "notion ai",
+        "notion ai review",
+        "how to use notion ai",
+        "notion ai tutorial",
+        "notion ai custom agents",
+        "notion ai alternative",
+        "ai productivity",
+        "ai automation"
+      ],
+      "url": "https://www.notion.com/product/ai",
+      "affiliate": false,
+      "link_checked": "2026-12-22",
+      "youtube": {
+        "id": "Hm3mC-0ovts",
+        "publish_at": "2026-12-23T00:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1191834103228884",
+        "publish_at": "2026-12-23T00:00:00+00:00"
+      },
+      "added": "2026-12-22"
+    },
+    {
       "slug": "tinct-ai",
       "name": "Tinct AI",
       "title": "Tinct AI: personalized landing pages that match each ad",
