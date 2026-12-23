@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "agentweb",
+      "name": "AgentWeb",
+      "title": "AgentWeb Android WebView Library: Load Pages with One Line",
+      "summary": "AgentWeb is an Android WebView library that simplifies embedding web pages. It lets developers load pages with minimal code and handles navigation, errors, and UI.",
+      "use_case": "Replace a lengthy custom WebView implementation with a few lines of AgentWeb code to load and manage a web page.",
+      "limitation": "Only works on Android; not compatible with iOS or web platforms.",
+      "key_points": [
+        "Powerful Android WebView library.",
+        "Provides solutions for common WebView issues.",
+        "Lightweight and highly flexible.",
+        "Supports Gradle 7+ integration."
+      ],
+      "faq": [
+        {
+          "q": "What is AgentWeb?",
+          "a": "AgentWeb is a powerful Android library built on WebView that simplifies web page integration."
+        },
+        {
+          "q": "Who is AgentWeb for?",
+          "a": "It’s aimed at Android developers who need an easy, flexible way to embed web content."
+        },
+        {
+          "q": "What are the limits of AgentWeb?",
+          "a": "It only runs on Android devices; it does not support iOS or desktop environments. Check the official site for more details."
+        }
+      ],
+      "category": "chatbot",
+      "tags": [
+        "agentweb",
+        "agentweb ai",
+        "agentweb review",
+        "how to use agentweb",
+        "agentweb tutorial",
+        "agentweb alternative",
+        "android webview",
+        "android library"
+      ],
+      "url": "https://github.com/Justson/AgentWeb",
+      "affiliate": false,
+      "link_checked": "2026-12-23",
+      "youtube": {
+        "id": "uC-LOhcb7E0",
+        "publish_at": "2026-12-23T17:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1340422281600611",
+        "publish_at": "2026-12-23T17:00:00+00:00"
+      },
+      "added": "2026-12-23"
+    },
+    {
       "slug": "grammarly",
       "name": "Grammarly",
       "title": "Grammarly Paraphraser Hack: AI Writing Assistant Rewrites Text Fast",
