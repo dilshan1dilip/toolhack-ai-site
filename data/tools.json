@@ -2,6 +2,56 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "opusclip",
+      "name": "OpusClip",
+      "title": "OpusClip ClipAnything Hack: Find Video Moments with Prompts",
+      "summary": "OpusClip ClipAnything is an AI video clipping feature that finds specific scenes from long videos using text prompts. Search actions, emotions, or topics to pull short clips from vlogs, gaming, or interviews without manual trimming. Check their official website for plan details and limits.",
+      "use_case": "Creators who want to extract short clips from non-dialogue videos like gaming, sports, or vlogs using text prompts.",
+      "limitation": "Finding specific visual cues depends on clear footage and accurate prompt descriptions; see the official site for plan limits.",
+      "key_points": [
+        "Turns long videos like vlogs, gaming, sports, and podcasts into short clips.",
+        "ClipAnything feature lets users find scenes using visual, audio, and sentiment prompts.",
+        "ReframeAnything automatically resizes footage and centers moving subjects with AI tracking."
+      ],
+      "faq": [
+        {
+          "q": "What is OpusClip?",
+          "a": "OpusClip is an AI video tool that turns long footage into short clips for social platforms using automated reframing and prompt-based clipping."
+        },
+        {
+          "q": "Who is OpusClip for?",
+          "a": "It is built for video creators, podcasters, vloggers, and social media managers who want to repurpose long video content quickly."
+        },
+        {
+          "q": "What are the limits of OpusClip?",
+          "a": "Clip generation depends on prompt clarity and source video quality. Check the official site for current plan allowances."
+        }
+      ],
+      "category": "ai-video",
+      "tags": [
+        "opusclip",
+        "opusclip ai",
+        "opusclip review",
+        "how to use opusclip",
+        "opusclip tutorial",
+        "opusclip clipanything",
+        "opusclip alternative",
+        "ai video editor"
+      ],
+      "url": "https://www.opus.pro/",
+      "affiliate": false,
+      "link_checked": "2026-12-23",
+      "youtube": {
+        "id": "a8uyMxJl5Ps",
+        "publish_at": "2026-12-24T00:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1513118441016348",
+        "publish_at": "2026-12-24T00:00:00+00:00"
+      },
+      "added": "2026-12-23"
+    },
+    {
       "slug": "agentweb",
       "name": "AgentWeb",
       "title": "AgentWeb Android WebView Library: Load Pages with One Line",
