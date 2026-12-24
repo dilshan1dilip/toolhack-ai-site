@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "title": "Claude Opus AI Assistant: Turn an Idea into a Ready Deck",
+      "summary": "Claude Opus is an AI assistant that turns brief prompts into decks, spreadsheets, and prototypes. Use it to convert a half‑formed concept into a polished presentation ready to edit.",
+      "use_case": "Start with a rough outline and get a complete PowerPoint deck ready to edit.",
+      "limitation": "It generates text‑based outputs like decks and spreadsheets but doesn’t create custom images or graphics.",
+      "key_points": [
+        "Claude Opus can turn ideas into decks, spreadsheets, and prototypes.",
+        "It acts as a proactive agent, handling routine tasks without prompts.",
+        "You can hand it a task, not just a question, for broader work automation.",
+        "Built by Anthropic for coding, design, and 3D builds."
+      ],
+      "faq": [
+        {
+          "q": "What is Claude Opus?",
+          "a": "Claude Opus is an AI assistant from Anthropic that helps create decks, spreadsheets, prototypes and handles work tasks."
+        },
+        {
+          "q": "Who is Claude Opus for?",
+          "a": "It’s aimed at professionals who need to turn ideas into polished work products quickly."
+        },
+        {
+          "q": "What are the limits of Claude Opus?",
+          "a": "It focuses on text‑based outputs and doesn’t produce custom graphics; check the official site for more details."
+        }
+      ],
+      "category": "image",
+      "tags": [
+        "claude opus",
+        "claude opus ai",
+        "claude opus 5.6",
+        "claude opus review",
+        "how to use claude opus",
+        "claude opus tutorial",
+        "claude opus alternative",
+        "ai assistant"
+      ],
+      "url": "https://claude.com/product/overview",
+      "affiliate": false,
+      "link_checked": "2026-12-24",
+      "youtube": {
+        "id": "bWzcryIx2Yk",
+        "publish_at": "2026-12-24T17:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1888538269013711",
+        "publish_at": "2026-12-24T17:00:00+00:00"
+      },
+      "added": "2026-12-24"
+    },
+    {
       "slug": "opusclip",
       "name": "OpusClip",
       "title": "OpusClip ClipAnything Hack: Find Video Moments with Prompts",
