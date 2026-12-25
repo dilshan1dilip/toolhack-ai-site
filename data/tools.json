@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "otter-ai",
+      "name": "Otter.ai",
+      "title": "Otter.ai Live Chat Action Items Trick: Capture Tasks Instantly",
+      "summary": "Otter.ai is an AI notetaker that offers a live chat feature. You can type ‘action items’ during a meeting and get an instant list of tasks.",
+      "use_case": "Team members who need to capture follow‑up tasks during remote meetings",
+      "limitation": "Live chat only works in meetings where the feature is enabled; check your plan for availability",
+      "key_points": [
+        "Otter AI Meeting Agent provides real‑time transcription and live chat.",
+        "Automated summaries, insights, and action items are generated after meetings.",
+        "Transcripts become searchable knowledge that powers your workflow.",
+        "Trusted by teams and loved by individual users."
+      ],
+      "faq": [
+        {
+          "q": "What is Otter.ai?",
+          "a": "Otter.ai is an AI notetaker that offers real‑time transcription, live chat, automated summaries, insights, and action items."
+        },
+        {
+          "q": "Who is Otter.ai for?",
+          "a": "It’s designed for teams and individuals who want searchable meeting notes and workflow integration."
+        },
+        {
+          "q": "What are the limits of Otter.ai?",
+          "a": "Some features, like live chat, depend on your plan; check the official site for specific limits."
+        }
+      ],
+      "category": "productivity",
+      "tags": [
+        "otter.ai",
+        "otter.ai review",
+        "how to use otter.ai",
+        "otter.ai tutorial",
+        "otter.ai live chat action items",
+        "otter.ai alternative",
+        "ai notetaker",
+        "live chat"
+      ],
+      "url": "https://otter.ai/",
+      "affiliate": false,
+      "link_checked": "2026-12-25",
+      "youtube": {
+        "id": "Va-AcWlCZK0",
+        "publish_at": "2026-12-26T00:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1846535559891230",
+        "publish_at": "2026-12-26T00:00:00+00:00"
+      },
+      "added": "2026-12-25"
+    },
+    {
       "slug": "grammarly",
       "name": "Grammarly",
       "title": "Grammarly Humanizer Trick: Keep Your Voice When Rewriting",
