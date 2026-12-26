@@ -2,6 +2,56 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "murf",
+      "name": "Murf",
+      "title": "Murf Falcon TTS Hack: Multilingual Voiceovers in Milliseconds",
+      "summary": "Murf Falcon TTS is an AI text‑to‑speech service that generates natural multilingual voiceovers. It lets creators produce ready‑to‑publish audio from a script in seconds, ideal for video subtitles or podcasts.",
+      "use_case": "Content creators and localization teams needing fast multilingual voiceovers.",
+      "limitation": "API usage is billed per characters and per audio hour; check your plan for limits.",
+      "key_points": [
+        "Falcon TTS provides multilingual text‑to‑speech with sub‑100 ms latency.",
+        "Finch STT offers streaming speech‑to‑text with high accuracy.",
+        "Trusted by over 300 Forbes‑2000 companies for real‑time voice agents."
+      ],
+      "faq": [
+        {
+          "q": "What is Murf Falcon TTS?",
+          "a": "Murf Falcon TTS is a multilingual text‑to‑speech API that generates natural‑sounding voice output with very low latency."
+        },
+        {
+          "q": "Who is Murf Falcon TTS for?",
+          "a": "It’s designed for developers, creators, and localization teams who need fast, expressive voiceovers or real‑time voice agents."
+        },
+        {
+          "q": "What are the limits of Murf Falcon TTS?",
+          "a": "Usage is charged per 1,000 characters and per hour of audio; check the official site for plan caps."
+        }
+      ],
+      "category": "voice",
+      "tags": [
+        "murf",
+        "murf ai",
+        "murf review",
+        "how to use murf",
+        "murf tutorial",
+        "murf falcon tts",
+        "falcon tts",
+        "ai voice generator"
+      ],
+      "url": "https://murf.ai/",
+      "affiliate": false,
+      "link_checked": "2026-12-26",
+      "youtube": {
+        "id": "9EwpFywUClA",
+        "publish_at": "2026-12-27T00:00:00+00:00"
+      },
+      "facebook": {
+        "id": "28981679754843395",
+        "publish_at": "2026-12-27T00:00:00+00:00"
+      },
+      "added": "2026-12-26"
+    },
+    {
       "slug": "otter-ai",
       "name": "Otter.ai",
       "title": "Otter.ai Live Chat Action Items Trick: Capture Tasks Instantly",
