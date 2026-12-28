@@ -2,6 +2,53 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "elevenlabs-voice-design-v4",
+      "name": "ElevenLabs Voice Design v4",
+      "title": "ElevenLabs Voice Design v4 AI voice design – Unique voices from text",
+      "summary": "ElevenLabs Voice Design v4 is an AI voice design tool that creates realistic voices from simple text descriptions. Use it to generate character voices for games, voiceovers, audiobooks, and more.",
+      "use_case": "Type a description like ‘young Australian surfer with a strong Aussie accent’ and receive a natural‑sounding narration ready for a game intro.",
+      "limitation": "After the $1 first month, pricing details aren’t shown on the site.",
+      "key_points": [
+        "Generates unique character voices from text prompts.",
+        "Supports regional accents and fine vocal details.",
+        "Built on Eleven's v4 emotive model for naturalness.",
+        "Can remix an existing voice sample."
+      ],
+      "faq": [
+        {
+          "q": "What is ElevenLabs Voice Design v4?",
+          "a": "It is an AI voice design tool that creates realistic voices from simple text descriptions."
+        },
+        {
+          "q": "Who is ElevenLabs Voice Design v4 for?",
+          "a": "Creators who need character voices for gaming, voiceovers, audiobooks, and similar projects."
+        }
+      ],
+      "category": "voice",
+      "tags": [
+        "elevenlabs voice design",
+        "elevenlabs voice design ai",
+        "elevenlabs voice design v4",
+        "elevenlabs voice design review",
+        "how to use elevenlabs voice design",
+        "elevenlabs voice design tutorial",
+        "ai voice design",
+        "elevenlabs alternative"
+      ],
+      "url": "https://elevenlabs.io/voice-design",
+      "affiliate": false,
+      "link_checked": "2026-12-28",
+      "youtube": {
+        "id": "HIz1CGMFZIA",
+        "publish_at": "2026-12-28T17:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1892266868687144",
+        "publish_at": "2026-12-28T17:00:00+00:00"
+      },
+      "added": "2026-12-28"
+    },
+    {
       "slug": "murf",
       "name": "Murf",
       "title": "Murf Falcon TTS Hack: Multilingual Voiceovers in Milliseconds",
