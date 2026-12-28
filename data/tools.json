@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "veed",
+      "name": "VEED",
+      "title": "Veed Talking Heads Hack: Make Videos Without a Camera",
+      "summary": "VEED is an AI video creation platform that generates talking heads, dubs audio, and adds subtitles. Turn any idea into feed-ready videos with custom brand colors and fonts without filming camera footage. Check the official site to see all available features and plan limits.",
+      "use_case": "Marketers and solopreneurs looking to produce social media video content without filming in front of a camera.",
+      "limitation": "Video export limits, dubbing allowances, and feature access vary across paid plans; check the official site for current tier details.",
+      "key_points": [
+        "Generates talking head videos from text prompts without requiring camera equipment.",
+        "Adds automated subtitles designed to retain viewer engagement across social feeds.",
+        "Applies custom brand colors, fonts, logos, and voice settings instantly to projects.",
+        "Offers built-in video dubbing and AI editing tools in a unified creation workflow."
+      ],
+      "faq": [
+        {
+          "q": "What is VEED?",
+          "a": "VEED is an AI video creation platform that lets creators make talking heads, dub audio, and generate styled subtitles in one workflow."
+        },
+        {
+          "q": "Who is VEED for?",
+          "a": "It is built for marketers, solopreneurs, and creators who need feed-ready branded videos without filming with a camera."
+        },
+        {
+          "q": "What are the limits of VEED?",
+          "a": "Feature availability and export allowances depend on your plan, so check the official site for detailed tier specifications."
+        }
+      ],
+      "category": "ai-video",
+      "tags": [
+        "veed",
+        "veed ai",
+        "veed review",
+        "how to use veed",
+        "veed tutorial",
+        "veed talking heads",
+        "veed alternative",
+        "ai video generator"
+      ],
+      "url": "https://www.veed.io/",
+      "affiliate": false,
+      "link_checked": "2026-12-28",
+      "youtube": {
+        "id": "o8BFH0hjYQ0",
+        "publish_at": "2026-12-29T00:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1195817292819162",
+        "publish_at": "2026-12-29T00:00:00+00:00"
+      },
+      "added": "2026-12-28"
+    },
+    {
       "slug": "elevenlabs-voice-design-v4",
       "name": "ElevenLabs Voice Design v4",
       "title": "ElevenLabs Voice Design v4 AI voice design – Unique voices from text",
