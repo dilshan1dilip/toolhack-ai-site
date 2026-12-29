@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "photoroom",
+      "name": "Photoroom",
+      "title": "Photoroom Product Page Analysis Hack: Get Photo Fix Suggestions",
+      "summary": "Photoroom is an AI visual editor that creates e‑commerce listing images and videos. It can analyze your product page and suggest specific photo fixes to improve conversions.",
+      "use_case": "Online sellers who want quick photo improvement suggestions for their product listings.",
+      "limitation": "Full recommendations are only available on paid plans; check the official site for plan limits.",
+      "key_points": [
+        "Turn product photos into listing images and videos to help you sell.",
+        "Enter your product page and Photoroom tells you what to fix.",
+        "Built for businesses that sell online.",
+        "Full AI photo and video solution for e‑commerce."
+      ],
+      "faq": [
+        {
+          "q": "What is Photoroom?",
+          "a": "Photoroom is an AI visual editor that transforms product photos into listing images and videos to help sell online."
+        },
+        {
+          "q": "Who is Photoroom for?",
+          "a": "It’s built for e‑commerce businesses and brands that need product photo optimization."
+        },
+        {
+          "q": "What are the limits of Photoroom?",
+          "a": "Some advanced analysis features require a paid plan; check the official site for details."
+        }
+      ],
+      "category": "image",
+      "tags": [
+        "photoroom",
+        "photoroom ai",
+        "photoroom review",
+        "how to use photoroom",
+        "photoroom tutorial",
+        "photoroom product page analysis",
+        "photoroom hack",
+        "product photo editing"
+      ],
+      "url": "https://www.photoroom.com/",
+      "affiliate": false,
+      "link_checked": "2026-12-29",
+      "youtube": {
+        "id": "0Eg2FTh2KNM",
+        "publish_at": "2026-12-30T00:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1715352036993487",
+        "publish_at": "2026-12-30T00:00:00+00:00"
+      },
+      "added": "2026-12-29"
+    },
+    {
       "slug": "aiwritebook",
       "name": "AIWriteBook",
       "title": "AIWriteBook AI Book Writer: Draft, Edit, Publish in Your Voice",
