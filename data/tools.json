@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "aiwritebook",
+      "name": "AIWriteBook",
+      "title": "AIWriteBook AI Book Writer: Draft, Edit, Publish in Your Voice",
+      "summary": "AIWriteBook is an AI book writer that helps you write, edit, format, and publish books in your own voice. Use it to turn a rough outline into a polished ebook with a custom cover.",
+      "use_case": "Start with a half‑finished manuscript and receive a finished, formatted ebook with a custom cover.",
+      "limitation": "It still needs a human editor for nuanced feedback.",
+      "key_points": [
+        "Writes, edits, formats, and publishes books in your voice.",
+        "Generates full chapters, metadata, and cover designs.",
+        "Provides a complete workflow from idea to audiobook.",
+        "Start your first book free on the website."
+      ],
+      "faq": [
+        {
+          "q": "What is AIWriteBook?",
+          "a": "AIWriteBook is an AI book writer that lets you write, edit, format, and publish books that sound like your own voice."
+        },
+        {
+          "q": "Who is AIWriteBook for?",
+          "a": "It’s aimed at writers who want to finish unfinished manuscripts and create ebooks or audiobooks with minimal effort."
+        },
+        {
+          "q": "What are the limits of AIWriteBook?",
+          "a": "It still requires human review for nuanced editing; check the official site for pricing details."
+        }
+      ],
+      "category": "voice",
+      "tags": [
+        "aiwritebook",
+        "aiwritebook ai",
+        "aiwritebook review",
+        "how to use aiwritebook",
+        "aiwritebook tutorial",
+        "ai book writer",
+        "aiwritebook alternative",
+        "ai writing tool"
+      ],
+      "url": "https://aiwritebook.com/",
+      "affiliate": false,
+      "link_checked": "2026-12-29",
+      "youtube": {
+        "id": "yXXzC-KqlXc",
+        "publish_at": "2026-12-29T17:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1009470868598724",
+        "publish_at": "2026-12-29T17:00:00+00:00"
+      },
+      "added": "2026-12-29"
+    },
+    {
       "slug": "veed",
       "name": "VEED",
       "title": "Veed Talking Heads Hack: Make Videos Without a Camera",
