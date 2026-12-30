@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "heygen",
+      "name": "HeyGen",
+      "title": "HeyGen Video Translation Hack: Speak Any Language",
+      "summary": "HeyGen video translation allows creators to translate video content into over 175 languages and dialects. You can upload existing videos or paste links to dub speech while preserving the speaker's original voice and lip movements.",
+      "use_case": "Video creators and businesses wanting to translate existing tutorials or marketing clips into multiple languages without hiring translators or re-recording.",
+      "limitation": "Background noise or multiple overlapping voices can reduce lip sync accuracy, and export quotas depend on your account tier.",
+      "key_points": [
+        "Translates video audio into more than 175 languages and dialects.",
+        "Preserves the speaker's natural voice and synchronizes lip movements automatically.",
+        "Accepts direct video file uploads or YouTube video links for instant translation.",
+        "Offers personal AI avatars that duplicate your face and voice without filming."
+      ],
+      "faq": [
+        {
+          "q": "What is HeyGen?",
+          "a": "HeyGen is an AI video generation platform that creates videos with custom avatars and translates existing video speech into over 175 languages."
+        },
+        {
+          "q": "Who is HeyGen for?",
+          "a": "It is built for creators, educators, and businesses looking to produce avatar videos or localize their video library for global audiences."
+        },
+        {
+          "q": "What are the limits of HeyGen?",
+          "a": "Audio with heavy background noise can reduce dubbing quality, and feature limits depend on your plan. Check the official site for current tier details."
+        }
+      ],
+      "category": "ai-video",
+      "tags": [
+        "heygen",
+        "heygen ai",
+        "heygen review",
+        "how to use heygen",
+        "heygen tutorial",
+        "heygen video translation",
+        "heygen alternative",
+        "ai video translation"
+      ],
+      "url": "https://www.heygen.com/",
+      "affiliate": false,
+      "link_checked": "2026-12-30",
+      "youtube": {
+        "id": "D4BQvMiTUGI",
+        "publish_at": "2026-12-31T00:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1162800536537960",
+        "publish_at": "2026-12-31T00:00:00+00:00"
+      },
+      "added": "2026-12-30"
+    },
+    {
       "slug": "photoroom",
       "name": "Photoroom",
       "title": "Photoroom Product Page Analysis Hack: Get Photo Fix Suggestions",
@@ -1315,57 +1366,6 @@
         "publish_at": "2026-12-15T17:00:00+00:00"
       },
       "added": "2026-12-15"
-    },
-    {
-      "slug": "heygen",
-      "name": "HeyGen",
-      "title": "HeyGen Hack: AI Video Translator Dubs Any Video",
-      "summary": "HeyGen is an AI video platform featuring the HeyGen video translator for dubbing content. Use it to translate YouTube videos and courses into over 175 languages with lip-sync technology.",
-      "use_case": "Solo creators and companies who want to localize existing videos across international audiences without reshooting.",
-      "limitation": "Check the official HeyGen website for usage limits and translation credits on your specific plan.",
-      "key_points": [
-        "Translates video audio into over 175 languages and dialects with voice preservation.",
-        "Synchronizes avatar lip movements to match translated words in real time.",
-        "Personal Avatar 6 creates consistent character models across wide, medium, and close-up frames.",
-        "Generates videos from pasted YouTube links or uploaded video files."
-      ],
-      "faq": [
-        {
-          "q": "What is HeyGen?",
-          "a": "HeyGen is an AI video creation platform that generates realistic personal avatars and translates spoken videos into multiple languages."
-        },
-        {
-          "q": "Who is the HeyGen video translator for?",
-          "a": "It is built for creators, educators, and businesses looking to localize their video library into over 175 languages without hiring voice actors."
-        },
-        {
-          "q": "What are the limits of HeyGen?",
-          "a": "Translation processing and video export lengths depend on your plan, so check the official HeyGen site for specific limits."
-        }
-      ],
-      "category": "ai-video",
-      "tags": [
-        "heygen",
-        "heygen review",
-        "how to use heygen",
-        "heygen tutorial",
-        "heygen video translator",
-        "heygen alternative",
-        "ai video translator",
-        "video dubbing ai"
-      ],
-      "url": "https://www.heygen.com/",
-      "affiliate": false,
-      "link_checked": "2026-12-14",
-      "youtube": {
-        "id": "VsLU8qNPU5E",
-        "publish_at": "2026-12-15T00:00:00+00:00"
-      },
-      "facebook": {
-        "id": "1470883691312016",
-        "publish_at": "2026-12-15T00:00:00+00:00"
-      },
-      "added": "2026-12-14"
     },
     {
       "slug": "arcjet",
