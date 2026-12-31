@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "trapman",
+      "name": "Trapman",
+      "title": "Trapman AI Honeypot: Test AI Attack Agents in a Safe Maze",
+      "summary": "Trapman is an AI honeypot that creates a maze of fake hosts to lure AI attack agents. Deploy it to trap rogue scanners and keep real servers safe.",
+      "use_case": "An AI scanning tool probes your corporate network; instead of reaching real servers, it is diverted into Trapman's endless maze of decoy hosts.",
+      "limitation": "Only runs on Node 20 or newer and does not make outbound network connections.",
+      "key_points": [
+        "Creates endless fake hosts to trap AI agents",
+        "Requires Node 20+ and has no outgoing connections",
+        "Can be deployed locally or behind Cloudflare for public access",
+        "Shows visitor logs with invented names to simulate real agents"
+      ],
+      "faq": [
+        {
+          "q": "What is Trapman?",
+          "a": "Trapman is an AI honeypot that builds a virtual maze of fake hosts to confuse and trap AI attack agents."
+        },
+        {
+          "q": "Who is Trapman for?",
+          "a": "It is aimed at security engineers who want to test or contain AI-driven scanning tools on their networks."
+        },
+        {
+          "q": "What are the limits of Trapman?",
+          "a": "It needs Node 20 or newer, has no outbound connections, and requires Cloudflare only for public deployment; check the official site for more details."
+        }
+      ],
+      "category": "image",
+      "tags": [
+        "trapman",
+        "trapman ai",
+        "trapman review",
+        "how to use trapman",
+        "trapman tutorial",
+        "ai honeypot",
+        "trapman alternative",
+        "ai security"
+      ],
+      "url": "https://github.com/colombo-77/trapman",
+      "affiliate": false,
+      "link_checked": "2026-12-31",
+      "youtube": {
+        "id": "bc705RC_z7E",
+        "publish_at": "2026-12-31T17:00:00+00:00"
+      },
+      "facebook": {
+        "id": "4534331806804847",
+        "publish_at": "2026-12-31T17:00:00+00:00"
+      },
+      "added": "2026-12-31"
+    },
+    {
       "slug": "heygen",
       "name": "HeyGen",
       "title": "HeyGen Video Translation Hack: Speak Any Language",
