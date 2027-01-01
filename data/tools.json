@@ -2,6 +2,57 @@
   "schema": 1,
   "tools": [
     {
+      "slug": "ai-talking-head-reel-editor",
+      "name": "ai-talking-head-reel-editor",
+      "title": "ai-talking-head-reel-editor AI reel editor: Convert raw video to reels",
+      "summary": "ai-talking-head-reel-editor is an AI talking head reel editor that turns raw talking‑head footage into premium vertical reels. It adds Bangla and English word‑timed captions, B‑roll, 3D props, sound effects and music automatically.",
+      "use_case": "Upload a 2‑minute product demo and receive a 30‑second vertical reel with Bangla and English subtitles, B‑roll and music.",
+      "limitation": "Only compatible with Claude Code or similar AI agents.",
+      "key_points": [
+        "Free skill that converts raw talking‑head video into a vertical reel.",
+        "Adds Bangla and English word‑timed captions automatically.",
+        "Includes B‑roll, 3D props, sound effects and music without manual editing.",
+        "Runs via Claude Code or compatible AI agents, no timeline needed."
+      ],
+      "faq": [
+        {
+          "q": "What is ai-talking-head-reel-editor?",
+          "a": "It is a free AI tool that turns raw talking‑head footage into a premium vertical reel with automatic captions, B‑roll and sound design."
+        },
+        {
+          "q": "Who is ai-talking-head-reel-editor for?",
+          "a": "Creators who have talking‑head or product videos and want ready‑to‑post reels without manual editing."
+        },
+        {
+          "q": "What are the limits of ai-talking-head-reel-editor?",
+          "a": "It requires Claude Code or a compatible AI agent and currently supports only Bangla and English captions."
+        }
+      ],
+      "category": "ai-video",
+      "tags": [
+        "ai-talking-head-reel-editor",
+        "ai-talking-head-reel-editor review",
+        "how to use ai-talking-head-reel-editor",
+        "ai-talking-head-reel-editor tutorial",
+        "ai talking head reel editor",
+        "ai talking head reel editor review",
+        "ai talking head reel editor alternative",
+        "ai video editor"
+      ],
+      "url": "https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor",
+      "affiliate": false,
+      "link_checked": "2027-01-01",
+      "youtube": {
+        "id": "WG0QacZ5-iU",
+        "publish_at": "2027-01-01T17:00:00+00:00"
+      },
+      "facebook": {
+        "id": "1693565655476068",
+        "publish_at": "2027-01-01T17:00:00+00:00"
+      },
+      "added": "2027-01-01"
+    },
+    {
       "slug": "capcut",
       "name": "CapCut",
       "title": "CapCut Auto Captions Hack: Subtitle Any Video Fast",
